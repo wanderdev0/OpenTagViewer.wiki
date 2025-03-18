@@ -20,9 +20,14 @@ You can enter a custom Anisette Server URL in the app right after it is opened f
 
 <details>
 
-<summary>
-### During Initial Login
-</summary>
+<summary>During Initial Login</summary>
+
+
+![screenshot_change_anisette_url_1](https://github.com/user-attachments/assets/138f9f05-9731-4a20-92cb-48dfce6a9bc8)
+
+![screenshot_change_anisette_url_2](https://github.com/user-attachments/assets/092be2df-a4e1-4398-8440-2973f7ea6deb)
+
+![screenshot_change_anisette_url_3](https://github.com/user-attachments/assets/06798e15-13b1-4d3a-ba6b-24d95949aa9b)
 
 
 </details>
