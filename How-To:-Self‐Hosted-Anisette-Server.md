@@ -1,3 +1,5 @@
+# Self-Hosting Anisette Server
+
 Many approaches are possible to do this. This wiki page documents one possible approach.
 
 At the end of the day you want to run one of these servers:
@@ -13,7 +15,7 @@ See also:
 
 
 
-#### 🆓 Self-Hosting Solution
+## 🆓 Self-Hosting Solution
 
 This is the approach I used in my testing. This is a free solution insofar as Oracle Cloud gives out permanent free VPS instances. I don't believe any other cloud providers are currently this generous.
 
