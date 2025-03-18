@@ -22,7 +22,7 @@ This is the approach I used in my testing. This is a free solution insofar as Or
 However, note that a credit card is required for this solution, as you have to authenticate using a credit card during the account registration process there.
 
 
-### Setting Up & Running Anisette Server
+**Steps:**
 
 1. Created a (free) UBUNTU VPS instance @ Oracle and gave it a public IPv4 IP
     - VPS specs in my test:
