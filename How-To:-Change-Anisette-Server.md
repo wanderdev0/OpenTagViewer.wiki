@@ -16,13 +16,9 @@ The server input box will require you to press the "completed"/✅ key on the ke
  
 
 
+## Changing Anisette Server after Login
 
-
-
-
-### How to use Custom Anisette Server in-app
-
-You can enter a custom Anisette Server URL in the app right after it is opened for the first time, or by going through the settings and re-doing the authentication process:
+You can enter a custom Anisette Server URL in the app right after it is opened for the first time, by logging out and navigating "back" (⬅️) from the user credentials input, or by going through the settings and re-doing the authentication process:
 
 <details>
 
