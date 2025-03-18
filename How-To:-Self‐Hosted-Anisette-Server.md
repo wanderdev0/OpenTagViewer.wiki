@@ -7,6 +7,7 @@ At the end of the day you want to run one of these servers:
 
 See also:
 
+- [macless-haystack README](https://github.com/dchristl/macless-haystack?tab=readme-ov-file#server-setup) on hosting this server
 - [SideStore's docs on hosting a custom Anisette Server](https://docs.sidestore.io/docs/advanced/anisette/)
 - [this project's README](https://github.com/SideStore/anisette-servers?tab=readme-ov-file#adding-your-own-anisette-server) and this project
 
