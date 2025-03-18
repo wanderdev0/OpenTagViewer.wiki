@@ -1,4 +1,4 @@
-# Changing Anisette Server
+# Choosing Anisette Server
 
 You need to choose an Anisette server initially, on app startup. 
 
