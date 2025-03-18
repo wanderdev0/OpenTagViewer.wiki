@@ -1,12 +1,24 @@
 # Changing Anisette Server
 
-You will need to choose an Anisette server initially, on app startup. 
-The default server that will be pre-populated in this field is [SideStore's server]().
+You need to choose an Anisette server initially, on app startup. 
 
-You can select a different "suggested" server from the drop-down (the list here is based on [this repo](https://github.com/SideStore/anisette-servers) managed by SideStore), or provide your own URL in the box.
+The default server that will be pre-populated in this field is [SideStore's server](https://sidestore.io/).
+
+
+You can select a different "suggested" server from the drop-down (the list here is based on [this repo](https://github.com/SideStore/anisette-servers) managed by SideStore), or provide your own URL in the box
 
 The server input box will require you to press the "completed"/✅ key on the keyboard when entering a custom URL. It will then try to send a HTTP request to the URL trying to see if the server is available. On success, it will allow you to proceed onto the next (true login) page.
+
+| Default Values | Choose Your Own Server And Click Confirm | Server Can't Be Reached (choose a different server in this case) |
+|------|------|------|
+|![screenshot_login_server_default](https://github.com/user-attachments/assets/f1a22adb-abcb-4086-8984-fb30640cc69a)|![screenshot_login_server_default1](https://github.com/user-attachments/assets/041e29c0-11e5-48f1-8cd6-ffe97ee22d8d)|![screenshot_login_server_default2](https://github.com/user-attachments/assets/de33bd47-c7a8-42ee-9cb6-d2e63adaf4cb)|
+
  
+
+
+
+
+
 
 ### How to use Custom Anisette Server in-app
 
