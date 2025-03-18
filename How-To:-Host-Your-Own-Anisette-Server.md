@@ -1,4 +1,4 @@
-# Self-Hosting Anisette Server
+# Host Your Own Anisette Server
 
 Many approaches are possible to do this. This wiki page documents one possible approach.
 
