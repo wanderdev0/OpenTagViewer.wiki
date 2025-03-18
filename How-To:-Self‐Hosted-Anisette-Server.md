@@ -25,4 +25,4 @@
             --network mh-network \
             dadoum/anisette-v3-server
         ```
-        If you need HTTP**S**/SSL/TLS, I would suggest making use of Nginx using the [docker-nginx-certbot](https://github.com/JonasAlfredsson/docker-nginx-certbot) project. In this summary I will avoid going any more in-depth on setting up Nginx as a reverse proxy to handle HTTPS traffic.
+        If you need HTTP**S**/SSL/TLS, I would suggest making use of Nginx + Certbot. I personally used [their `Nginx + Linux (snap)` setup guide](https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal).
