@@ -15,11 +15,11 @@ See also:
 
 
 
-## 🆓 Self-Hosting Solution
+## 🆓 Cloud Hosting - [Oracle Cloud](https://www.oracle.com/cloud/free/)
 
 This is the approach I used in my testing. This is a free solution insofar as Oracle Cloud gives out permanent free VPS instances. I don't believe any other cloud providers are currently this generous.
 
-However, a credit card is required for this solution.
+However, note that a credit card is required for this solution, as you have to authenticate using a credit card during the account registration process there.
 
 
 
