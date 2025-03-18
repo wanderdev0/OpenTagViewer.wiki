@@ -14,7 +14,7 @@ See also:
 - [this project's README](https://github.com/SideStore/anisette-servers?tab=readme-ov-file#adding-your-own-anisette-server) and this project
 
 
-### Changing to Custom Server
+### Changing to Custom Anisette Server
 
 This is quite simple. Simply enter your custom server's base URL through any of the methods described in [this page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server).
 
