@@ -7,7 +7,7 @@ The default server that will be pre-populated in this field is [SideStore's serv
 
 You can select a different "suggested" server from the drop-down (the list here is based on [this repo](https://github.com/SideStore/anisette-servers) managed by SideStore), or provide your own URL in the box
 
-The server input box will require you to press the "completed"/✅ key on the keyboard when entering a custom URL. It will then try to send a HTTP request to the URL trying to see if the server is available. On success, it will allow you to proceed onto the next (true login) page.
+The server input box will require you to press the "completed"/✅ key on the keyboard when entering a custom URL. It will then try to send a HTTP request to the URL trying to see if the server is available.
 
 | Default Values | Choose Your Own Server And Click Confirm | Server Can't Be Reached (choose a different server in this case) |
 |------|------|------|
