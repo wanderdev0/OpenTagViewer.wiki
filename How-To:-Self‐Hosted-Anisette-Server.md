@@ -1,4 +1,15 @@
-Many approaches are po
+Many approaches are possible to do this. This wiki page documents one possible approach.
+
+At the end of the day you want to run one of these servers:
+
+- [omnisette-server](https://github.com/sidestore/omnisette-server)
+- [anisette-v3-server](https://github.com/dadoum/anisette-v3-server)
+
+See also:
+
+- [SideStore's docs on hosting a custom Anisette Server](https://docs.sidestore.io/docs/advanced/anisette/)
+- [this project's README](https://github.com/SideStore/anisette-servers?tab=readme-ov-file#adding-your-own-anisette-server) and this project
+
 
 #### One Possible Approach
 
