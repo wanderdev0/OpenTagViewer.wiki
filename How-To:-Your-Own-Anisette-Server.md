@@ -14,23 +14,7 @@ See also:
 - [this project's README](https://github.com/SideStore/anisette-servers?tab=readme-ov-file#adding-your-own-anisette-server) and this project
 
 
-### How to use Custom Anisette Server in-app
 
-You can enter a custom Anisette Server URL in the app right after it is opened for the first time, or by going through the settings and re-doing the authentication process:
-
-<details>
-
-<summary>During Initial Login</summary>
-
-After already having logged in, you can change your Anisette Server via the Settings page.
-
-
-| Step 1  | Step 2 | Step 3 |
-| ------------- | ------------- | ------------- |
-| ![screenshot_change_anisette_url_1](https://github.com/user-attachments/assets/5c74f826-e2fd-4253-93a1-c370e0e48401) | ![screenshot_change_anisette_url_2](https://github.com/user-attachments/assets/fdabc1bc-f79b-4ae9-8011-5d0053a07471) | ![screenshot_change_anisette_url_3](https://github.com/user-attachments/assets/7c628920-431a-4f0e-aaee-be3cff047353) |
-
-
-</details>
 
 
 ## 🆓 Cloud Hosting - [Oracle Cloud](https://www.oracle.com/cloud/free/)
