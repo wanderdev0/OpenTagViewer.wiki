@@ -12,9 +12,14 @@ See also:
 - [this project's README](https://github.com/SideStore/anisette-servers?tab=readme-ov-file#adding-your-own-anisette-server) and this project
 
 
-#### One Possible Approach
 
-This is the approach I used in my testing.
+#### 🆓 Self-Hosting Solution
+
+This is the approach I used in my testing. This is a free solution insofar as Oracle Cloud gives out permanent free VPS instances. I don't believe any other cloud providers are currently this generous.
+
+However, a credit card is required for this solution.
+
+
 
 1. Created a (free) UBUNTU VPS instance @ Oracle and gave it a public IPv4 IP
     - VPS specs in my test:
