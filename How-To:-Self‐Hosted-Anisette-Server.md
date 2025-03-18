@@ -1,4 +1,8 @@
-#### How I set up my own anisette server
+Many approaches are po
+
+#### One Possible Approach
+
+This is the approach I used in my testing.
 
 1. Created a (free) UBUNTU VPS instance @ Oracle and gave it a public IPv4 IP
     - VPS specs in my test:
