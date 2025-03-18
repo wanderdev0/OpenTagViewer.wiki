@@ -20,7 +20,9 @@ You can enter a custom Anisette Server URL in the app right after it is opened f
 
 <details>
 
-<summary>During Initial Login</summary>
+<summary>
+### During Initial Login
+</summary>
 
 
 </details>
