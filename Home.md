@@ -7,7 +7,7 @@ This wiki contains a summary of some good-to-know information when it comes to u
 
 To use the app at this point in time, you're going to need:
 
-- An Android phone with the OpenTagViewer app installed on it
+- An Android phone with the `OpenTagViewer` app installed on it
 - A (free) [Apple Account](account.apple.com) with 2FA enabled either via `SMS` or `Trusted Device`
   - You can easily create a "throwaway" account
 - One or more **AirTags**, which need to [already be registered with Apple via the iOS `FindMy` app](https://support.apple.com/en-us/101602#:~:text=Hold%20your%20AirTag%20near%20your,your%20AirTag%2C%20then%20tap%20Continue.)
