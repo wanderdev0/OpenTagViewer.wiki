@@ -27,6 +27,7 @@ Summarized:
 
 ### 1. Download & Run Script ⬇️
 
+
 Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8). E.g. using `wget`:
 ```bash
 wget https://gist.githubusercontent.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8/raw/87ed8dcc14a31f1748cce3214d5793583e007d24/airtag-decryptor.swift
@@ -58,10 +59,13 @@ Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYY
 </details>
 
 ### 2. Create some new folder 📂
-Create this folder anywhere and with any chosen name, e.g. `my-exported-files`
+
+
+Create some new folder anywhere and with any chosen name, e.g. `my-exported-files`
 
 
 ### 3. Copy Files from extracted data 🖨️
+
 
 From the folder that was created in step 2, copy all of the following files/folders into your `my-exported-files` folder (you can ignore all the other folders like `BeaconEstimatedLocation`, `CKTokens`, `KeyAlignmentRecords`, etc.):
 
@@ -84,6 +88,7 @@ exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big n
 
 ### 4. Verify Folder Structure 👨‍💻
 
+
 Verify that the file structure you have in your `my-exported-files` now looks like this
 
 ```
@@ -104,10 +109,12 @@ my-exported-files/
 
 ### 5. Zip the Contents 🤐
 
+
 While inside of the `my-exported-files` folder, select everything and zip it into a `.zip` file of any name, e.g. `my-exported-files.zip`
 
 
 ### 6. Import inside App 📱
+
 
 This file can now be imported on any android device via the OpenTagViewer UI:
 
