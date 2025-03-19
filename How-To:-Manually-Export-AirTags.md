@@ -40,9 +40,9 @@ swift airtag-decryptor.swift
 ```
 
 The script will open a folder once it is complete, and this folder will contain the decrypted cache data. 
-<details>
 
-<summary>The folder structure should contain files in this format</summary>
+
+The folder structure should contain files in this format
 Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYYYYYYYY` are random UUIDs):
 
 ```
@@ -56,7 +56,6 @@ Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYY
 │   └── ...
 └── ...
 ```
-</details>
 
 ### 2. Create some new folder 📂
 
