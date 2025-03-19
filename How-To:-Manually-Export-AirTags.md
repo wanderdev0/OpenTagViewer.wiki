@@ -48,9 +48,12 @@ Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYY
 └── ...
 ```
 </details>
+<br><br>
 
 ### 2. 📂 Create some new folder 
 Create this folder anywhere and with any chosen name, e.g. `my-exported-files`
+
+<br><br>
 
 ### 3. 🖨️ Copy Files from extracted data
 
@@ -72,6 +75,7 @@ via: Manually Created Zip File Following Wiki Guide
 sourceUser: <your name goes here>
 exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>
 ```
+<br><br>
 
 ### 4. 👨‍💻 Verify Folder Structure
 
@@ -92,10 +96,13 @@ my-exported-files/
 └── OPENTAGVIEWER.yml
 ```
 
+<br><br>
+
 ### 5. 🤐 Zip the Contents
 
 While inside of the `my-exported-files` folder, select everything and zip it into a `.zip` file of any name, e.g. `my-exported-files.zip`
 
+<br><br>
 
 ### 6. 📱 Import inside App
 
