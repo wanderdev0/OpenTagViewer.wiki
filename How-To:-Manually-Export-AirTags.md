@@ -27,9 +27,7 @@ Summarized:
 
 ### 1. Download & Run Script ⬇️
 
-Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8).
-
-E.g. using `wget`:
+Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8). E.g. using `wget`:
 ```bash
 wget https://gist.githubusercontent.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8/raw/87ed8dcc14a31f1748cce3214d5793583e007d24/airtag-decryptor.swift
 ```
