@@ -12,13 +12,97 @@ A `Mac` or `MacOS VM` with Operating System version **AT MOST** `Sonoma (14)`, w
 
 Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux.
 
-## Process - Bash Script
 
-A summary.
+## Process
+
+### 1.Download Script
+
+Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8).
+
+E.g. using `wget`:
+```bash
+wget https://gist.githubusercontent.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8/raw/87ed8dcc14a31f1748cce3214d5793583e007d24/airtag-decryptor.swift
+```
+
+And execute the script by running this command in the terminal
+
+```bash
+swift airtag-decryptor.swift
+```
+
+The script will open a folder once it is complete, and this folder will contain the decrypted cache data. 
+<details>
+
+<summary>The folder structure should contain files in this format</summary>
+Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYYYYYYYY` are random UUIDs):
+
+```
+<generated output folder>/
+├── BeaconNamingRecord/
+│   ├── XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX/
+│   │   └── YYYYYYYY-YYYY-YYYY-YYYY-YYYYYYYYYYYY.plist
+│   └── ...
+├── OwnedBeacons/
+│   ├── XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX.plist
+│   └── ...
+└── ...
+```
+</details>
+
+### 2. Create some new folder 
+Create this folder anywhere and with any chosen name, e.g. `my-exported-files`
+
+### 3. Copy Files from extracted data
+
+From the folder that was created in step 2, copy all of the following files/folders into your `my-exported-files` folder (you can ignore all the other folders like `BeaconEstimatedLocation`, `CKTokens`, `KeyAlignmentRecords`, etc.):
+
+1. Everything in the `BeaconNamingRecord` folder
+2. Everything in the `OwnedBeacons` folder
+
+Inside the `my-exported-files` folder, you should now have just the two folders: `BeaconNamingRecord` and `OwnedBeacons`
+
+Add a file: `OPENTAGVIEWER.yml` with this content in the `my-exported-files` folder:
+
+1. Replace `<your name goes here>` with your name: e.g. `shane@wander.dev`
+2. Replace `<go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>` with the Unix Time in Milliseconds. You can get this number from this website: [currentmillis.com](https://currentmillis.com/)
+
+```yaml
+version: 1.0.0
+via: Manually Created Zip File Following Wiki Guide
+sourceUser: <your name goes here>
+exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>
+```
+
+### 4. Verify Folder Structure
+
+Verify that the file structure you have in your `my-exported-files` now looks like this
+
+```
+my-exported-files/
+├── BeaconNamingRecord/
+│   ├── <UUID>/
+│   │   └── <UUID>.plist
+│   ├── <UUID>/
+│   │   └── <UUID>.plist
+│   └── ...
+├── OwnedBeacons/
+│   ├── <UUID>.plist
+│   ├── <UUID>.plist
+│   └── ...
+└── OPENTAGVIEWER.yml
+```
+
+### 5. Zip the Contents
+
+While inside of the `my-exported-files` folder, select everything and zip it into a `.zip` file of any name, e.g. `my-exported-files.zip`
 
 
-## Process - UI driven
+### 6. Import inside App
 
+This file can now be imported on any android device via the OpenTagViewer UI:
 
+|Step 1: Login to Apple Account & Open top-right Drop-down|Step 2: Select your `my-exported-files.zip` file|Step 3: Devices are now imported!|
+|---------|---------|---------|
+|![screenshot_preimport](https://github.com/user-attachments/assets/65bee90c-328c-44ea-bd67-a33ba4afe7c7)|![screenshot_import](https://github.com/user-attachments/assets/ee4529ca-5e5f-44a8-a141-4e5505a4dcea)|![screenshot_postimport](https://github.com/user-attachments/assets/16936dd6-a7bb-4d1b-b959-cdca16e43969)|
 
 
