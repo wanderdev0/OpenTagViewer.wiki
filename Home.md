@@ -19,7 +19,7 @@ To use the app at this point in time, you're going to need:
   - This `MacOS` device is only needed **once** to export details about the AirTags for the OpenTagViewer app.
 
 
-##  How To Set Everything Up 🏃
+##  How to set everything up 🏃
 
 1. Install the OpenTagViewer app on your phone
 2. Choose an [Anisette Server](https://docs.sidestore.io/docs/advanced/anisette/) (you can [change this later](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server))
