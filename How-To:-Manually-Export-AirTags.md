@@ -15,7 +15,7 @@ Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker
 
 ## Process
 
-### 1.Download Script
+### 1. ⬇️ Download Script
 
 Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8).
 
@@ -49,10 +49,10 @@ Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYY
 ```
 </details>
 
-### 2. Create some new folder 
+### 2. 📂 Create some new folder 
 Create this folder anywhere and with any chosen name, e.g. `my-exported-files`
 
-### 3. Copy Files from extracted data
+### 3. 🖨️ Copy Files from extracted data
 
 From the folder that was created in step 2, copy all of the following files/folders into your `my-exported-files` folder (you can ignore all the other folders like `BeaconEstimatedLocation`, `CKTokens`, `KeyAlignmentRecords`, etc.):
 
@@ -73,7 +73,7 @@ sourceUser: <your name goes here>
 exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>
 ```
 
-### 4. Verify Folder Structure
+### 4. 👨‍💻 Verify Folder Structure
 
 Verify that the file structure you have in your `my-exported-files` now looks like this
 
@@ -92,12 +92,12 @@ my-exported-files/
 └── OPENTAGVIEWER.yml
 ```
 
-### 5. Zip the Contents
+### 5. 🤐 Zip the Contents
 
 While inside of the `my-exported-files` folder, select everything and zip it into a `.zip` file of any name, e.g. `my-exported-files.zip`
 
 
-### 6. Import inside App
+### 6. 📱 Import inside App
 
 This file can now be imported on any android device via the OpenTagViewer UI:
 
