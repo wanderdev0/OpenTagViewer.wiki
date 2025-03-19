@@ -30,5 +30,4 @@ To use the app at this point in time, you're going to need:
 4. Generate an export `.zip` file by following [this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags)
    - ℹ️ Automating this via an UI-based tool is pending!
 5. Import the `.zip` file in the OpenTagViewer UI
-6. ...
-7. Profit! You will now be able to track your AirTags on your Android phone indefinitely
+6. Profit! You will now be able to track your AirTags on your Android phone indefinitely
