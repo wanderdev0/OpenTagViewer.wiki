@@ -15,7 +15,17 @@ Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker
 
 ## Process
 
-### 1. ⬇️ Download Script
+Summarized:
+
+1. ⬇️ Download & Run Script
+2. 📂 Create some new folder
+3. 🖨️ Copy Files from extracted data
+4. 👨‍💻 Verify Folder Structure
+5. 🤐 Zip the Contents
+6. 📱 Import inside App
+
+
+### 1. ⬇️ Download & Run Script
 
 Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8).
 
@@ -48,12 +58,10 @@ Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYY
 └── ...
 ```
 </details>
-<br>
 
 ### 2. 📂 Create some new folder 
 Create this folder anywhere and with any chosen name, e.g. `my-exported-files`
 
-<br>
 
 ### 3. 🖨️ Copy Files from extracted data
 
@@ -75,7 +83,6 @@ via: Manually Created Zip File Following Wiki Guide
 sourceUser: <your name goes here>
 exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>
 ```
-<br>
 
 ### 4. 👨‍💻 Verify Folder Structure
 
@@ -96,13 +103,11 @@ my-exported-files/
 └── OPENTAGVIEWER.yml
 ```
 
-<br>
 
 ### 5. 🤐 Zip the Contents
 
 While inside of the `my-exported-files` folder, select everything and zip it into a `.zip` file of any name, e.g. `my-exported-files.zip`
 
-<br>
 
 ### 6. 📱 Import inside App
 
