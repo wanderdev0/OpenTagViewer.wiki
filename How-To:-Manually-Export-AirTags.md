@@ -75,14 +75,22 @@ Inside the `my-exported-files` folder, you should now have just the two folders:
 
 Add a file: `OPENTAGVIEWER.yml` with this content in the `my-exported-files` folder:
 
-1. Replace `<your name goes here>` with your name: e.g. `shane@wander.dev`
-2. Replace `<go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>` with the Unix Time in Milliseconds. You can get this number from this website: [currentmillis.com](https://currentmillis.com/)
-
 ```yaml
 version: 1.0.0
 via: Manually Created Zip File Following Wiki Guide
 sourceUser: <your name goes here>
 exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>
+```
+1. Replace `<your name goes here>` with your name: e.g. `shane@wander.dev`
+2. Replace `<go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>` with the Unix Time in Milliseconds. You can get this number from this website: [currentmillis.com](https://currentmillis.com/)
+
+Example content looks like this:
+
+```yaml
+version: 1.0.0
+via: Manually Created Zip File Following Wiki Guide
+sourceUser: shane@wander.dev
+exportTimestamp: 1742348341938
 ```
 
 ### 4. Verify Folder Structure 👨‍💻
