@@ -2,7 +2,7 @@
 
 There are 2 general strategies that can be used:
 
-1. Use the MacOS UI Export Wizard
+1. [Use the MacOS UI Export Wizard](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#macos-export-app--recommended) (Recommended)
 2. Export the tags Manually 
 
 The simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0) to generate an export zip for you.
@@ -15,7 +15,7 @@ A `Mac` or `MacOS VM` with Operating System version **AT MOST** `Sonoma (14)`, w
 
 Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux.
 
-## MacOS Export App (⭐ Recommended)
+## MacOS Export Wizard(⭐ Recommended)
 
 You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true)
 
