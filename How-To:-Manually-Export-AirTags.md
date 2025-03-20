@@ -184,6 +184,12 @@ my-exported-files/
 
 While inside of the `my-exported-files` folder, select everything and zip it into a `.zip` file of any name, e.g. `my-exported-files.zip`
 
+```sh
+(cd ~/my-exported-files.zip && zip -r -X "../my-exported-files.zip" .)
+```
+
+This `.zip` can now be imported inside of the OpenTagViewer app.
+
 
 ### 6. Import inside App 📱
 
