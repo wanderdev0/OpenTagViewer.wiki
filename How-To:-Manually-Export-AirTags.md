@@ -33,6 +33,8 @@ Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/52
 wget https://gist.githubusercontent.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8/raw/87ed8dcc14a31f1748cce3214d5793583e007d24/airtag-decryptor.swift
 ```
 
+Alternatively, [this python script](https://github.com/parawanderer/OpenTagViewer/tree/main/python#-python-utility-scripts) can be used too, which will do a very similar job.
+
 And execute the script by running this command in the terminal
 
 ```bash
