@@ -26,42 +26,80 @@ Summarized:
 
 ### 1. Download & Run Script ⬇️
 
+<details>
+<summary><b>Option 1: 🐦 Swift Script</b></summary>
 
-Download this script: [airtag-decryptor.swift](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8). E.g. using `wget`:
-```bash
+<br>
+Download this script: <a href="https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8">airtag-decryptor.swift</a>. 
+
+E.g. using `wget`:
+```sh
 wget https://gist.githubusercontent.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8/raw/87ed8dcc14a31f1748cce3214d5793583e007d24/airtag-decryptor.swift
 ```
 
-And execute the script by running this command in the terminal
+And execute the script by running this command in the terminal on your MacOS machine. Swift should already be installed by default on MacOS.
 
-```bash
+```sh
 swift airtag-decryptor.swift
 ```
+</details>
+<details>
+<summary><b>Option 2: 🐍 Python Script</b></summary>
 
-Alternatively, [this python script](https://github.com/parawanderer/OpenTagViewer/tree/main/python#-python-utility-scripts) can be used too, which will do a very similar job.
+<br>
+Alternatively to Swift, <a href=https://github.com/parawanderer/OpenTagViewer/tree/main/python#-python-utility-scripts">this python script</a> can be used too, which will do a very similar job.
 
-Either script will open a folder once it is complete, and this folder will contain the decrypted cache data. 
+To use this script, you need to have Python and its dependencies installed:
 
 
-The folder structure should contain files in this format
-Where `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` and `YYYYYYYY-YYYY-YYYY-YYYY-YYYYYYYYYYYY` are random UUIDs):
+```sh
+brew install python3
+pip install pycryptodome
+```
+
+You can then get the script:
+```sh
+wget https://raw.githubusercontent.com/parawanderer/OpenTagViewer/refs/heads/main/python/airtag_decryptor.py
+```
+
+And execute it:
+```sh
+python airtag_decryptor.py
+```
+
+The results will be output to `~/plist_decrypt_output` by default. This folder will open when the export completes successfully!
+
+
+</details>
+
+
+Either script will open a folder once it is complete, and this folder will contain some MacOS decrypted cache data, which includes data about "Beacons" -- i.e. `FindMy` devices. 
+
+
+The folder structure should contain files in this format:
 
 ```
 <generated output folder>/
 ├── BeaconNamingRecord/
-│   ├── XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX/
-│   │   └── YYYYYYYY-YYYY-YYYY-YYYY-YYYYYYYYYYYY.plist
+│   ├── <UUID 1>/
+│   │   └── <UUID 2>.plist
 │   └── ...
 ├── OwnedBeacons/
-│   ├── XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX.plist
+│   ├── <UUID 1>.plist
 │   └── ...
 └── ...
 ```
+
+Observe that every possible `OwnedBeacons/<UUID 1>.plist` file matches to a folder `BeaconNamingRecord/<UUID 1>`. This latter folder contains one more `.plist` file inside, which is named with some other UUID `<UUID 2>`.
 
 ### 2. Create some new folder 📂
 
 
 Create some new folder anywhere and with any chosen name, e.g. `my-exported-files`
+
+```sh
+mkdir ~/my-exported-files
+```
 
 
 ### 3. Copy Files from extracted data 🖨️
@@ -71,6 +109,10 @@ From the folder that was created in step 2, copy all of the following files/fold
 
 1. Everything in the `BeaconNamingRecord` folder
 2. Everything in the `OwnedBeacons` folder
+
+```sh
+
+```
 
 Inside the `my-exported-files` folder, you should now have just the two folders: `BeaconNamingRecord` and `OwnedBeacons`
 
