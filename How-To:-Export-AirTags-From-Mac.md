@@ -98,7 +98,7 @@ Done! <br>
 
 To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
 
-## Extract Beacon Files using script and Compose Zip Manually
+## Extract AirTag data and create zip file Manually
 
 The alternative to using the MacOS App is to compile a Zip file manually.
 
