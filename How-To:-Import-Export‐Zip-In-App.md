@@ -1,4 +1,4 @@
-# Importing Export File into App 📱
+# Importing Export-Zip into App 📱
 
 Any `.zip` file exported by any of the following means:
 - Using the [MacOS app](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0)
