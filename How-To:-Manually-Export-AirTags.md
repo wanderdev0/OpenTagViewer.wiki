@@ -20,7 +20,7 @@ Summarized:
 2. [Create some new folder 📂](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#1-download--run-script-%EF%B8%8F)
 3. [Copy Files from extracted data 🖨️](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#3-copy-files-from-extracted-data-%EF%B8%8F)
 4. [Verify Folder Structure 👨‍💻](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#4-verify-folder-structure-)
-5. [Zip the Contents 🤐](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#5--zip-the-contents)
+5. [Zip the Contents 🤐](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#5-zip-the-contents-)
 6. [Import inside App 📱](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#6--import-inside-app)
 
 
