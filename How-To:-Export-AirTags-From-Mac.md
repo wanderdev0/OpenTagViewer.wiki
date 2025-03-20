@@ -7,7 +7,7 @@ Import steps for inside of the Android App can be found back [here](https://gith
 
 ## MacOS Export App (⭐ Recommended)
 
-You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0)
+You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true)
 
 ### Installation + Usage:
 
