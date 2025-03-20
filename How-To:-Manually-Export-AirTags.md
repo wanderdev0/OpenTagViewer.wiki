@@ -142,6 +142,22 @@ sourceUser: shane@wander.dev
 exportTimestamp: 1742348341938
 ```
 
+Here's a convenient shell command to create this file for you:
+
+```sh
+touch ~/my-exported-files/OPENTAGVIEWER.yml
+
+EXPORT_TIME="$(date +%s)000"
+
+cat > ~/my-exported-files/OPENTAGVIEWER.yml << EOF
+version: 1.0.0
+via: Manually Created Zip File Following Wiki Guide
+sourceUser: $USER
+exportTimestamp: $EXPORT_TIME
+EOF
+```
+
+
 ### 4. Verify Folder Structure 👨‍💻
 
 
