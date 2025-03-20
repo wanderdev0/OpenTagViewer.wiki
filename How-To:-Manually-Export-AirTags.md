@@ -17,7 +17,7 @@ Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker
 Summarized:
 
 1. [Download & Run Script ⬇️](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#1-download--run-script-%EF%B8%8F)
-2. [Create some new folder 📂](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#2--create-some-new-folder)
+2. [Create some new folder 📂](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#1-download--run-script-%EF%B8%8F)
 3. [Copy Files from extracted data 🖨️](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#3-%EF%B8%8F-copy-files-from-extracted-data)
 4. [Verify Folder Structure 👨‍💻](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#4--verify-folder-structure)
 5. [Zip the Contents 🤐](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#5--zip-the-contents)
