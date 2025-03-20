@@ -1,6 +1,11 @@
 # Importing Export File into App 📱
 
-This file can now be imported on any android device via the OpenTagViewer UI:
+Any `.zip` file exported by any of the following means:
+- Using the [MacOS app](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0)
+- Using the [`airtag_decryptor.py` python script from here](https://github.com/parawanderer/OpenTagViewer/tree/main/python#airtag_decryptorpy) and zipping it manually following [this guide](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags)
+- Using a different script for decrypting the Beacon data and following [this guide](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags) to and zipping it manually
+
+Can be imported on any android device via the OpenTagViewer UI:
 
 |Step 1: Login to Apple Account & Open top-right Drop-down|Step 2: Select your `my-exported-files.zip` file|Step 3: Devices are now imported!|
 |---------|---------|---------|
