@@ -1,6 +1,6 @@
 # Manually Export AirTags from a Mac (or MacOS VM)
 
-You can manually export AirTag data from a Mac (or MacOS VM) to a `.zip` file to then be able to import it into the `OpenTagViewer` app.
+You can manually export AirTag data from a Mac (or MacOS VM) to a `.zip` file to then be able to import it into the OpenTagViewer Android app.
 
 This process is relatively straightforward, though somewhat cumbersome. Use the [MacOS Export App](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac) to make this quicker.
 
