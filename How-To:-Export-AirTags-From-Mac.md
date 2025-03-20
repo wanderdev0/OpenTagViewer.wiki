@@ -66,7 +66,7 @@ The app will show the list of devices that you can export to your Android device
 
 <details>
 <summary>
-6. 🗂️ Choose a file name and save the zip file somewhere such that you can import it on your Android phone afterwards
+6. 🗂️ Choose a file name and save the zip file somewhere, such that you can import it on your Android phone afterwards
 </summary>
 
 ![image](https://github.com/user-attachments/assets/00902c75-94d8-4fbe-81f6-1027aac61637)
