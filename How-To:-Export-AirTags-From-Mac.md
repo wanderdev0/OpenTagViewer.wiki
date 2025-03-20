@@ -17,7 +17,7 @@ A `Mac` or `MacOS VM` with Operating System version **AT MOST** `Sonoma (14)`, w
 
 Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux.
 
-## MacOS Export Wizard(⭐ Recommended)
+## MacOS Export Wizard (⭐ Recommended)
 
 You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true)
 
