@@ -104,6 +104,7 @@ mkdir ~/my-exported-files
 
 ### 3. Copy Files from extracted data 🖨️
 
+#### Copy Needed Folders
 
 From the folder that was created in step 2, copy all of the following files/folders into your `my-exported-files` folder (you can ignore all the other folders like `BeaconEstimatedLocation`, `CKTokens`, `KeyAlignmentRecords`, etc.):
 
@@ -117,6 +118,7 @@ cp -r ~/plist_decrypt_output/BeaconNamingRecord ~/my-exported-files
 Replace `~/plist_decrypt_output` with your decoded results output folder name.
 
 
+#### Add Metadata File
 
 Inside the `my-exported-files` folder, you should now have just the two folders: `BeaconNamingRecord` and `OwnedBeacons`
 
