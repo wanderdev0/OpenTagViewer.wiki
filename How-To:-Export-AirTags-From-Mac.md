@@ -5,24 +5,27 @@ There are 3 general strategies that can be used, the simplest of which is [using
 Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
 
 
-## OpenTagViewer MacOS Export App (⭐ Recommended)
+## MacOS Export App (⭐ Recommended)
 
 You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0)
 
 ### Installation + Usage:
 
-1. 📁 Download the [latest available zip file](https://github.com/parawanderer/OpenTagViewer/releases) named `OpenTagViewer-ExportWizardMacOS-<version>.zip`
+1. 📁 Download the [latest available zip](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true) named `OpenTagViewer-ExportWizardMacOS-<version>.zip`
 
 <details>
-<summary>2. 📁 Unzip the File</summary>
+<summary>2. 📁 Unzip and run the app (double-click the OpenTagViewer icon)</summary>
 
+<br>
 ![image](https://github.com/user-attachments/assets/de9019ab-051e-447f-b6fe-f577e3ff65d6)
 
 </details>
 
 <details>
-<summary>3. ⚠️ You will get a warning about the app coming from an "unknown developer"</summary>
+<summary>3. ⚠️ Whitelist OpenTagViewer app</summary>
 
+<br>
+You will get a warning about the app coming from an "unknown developer"
 
 Follow [this official guide](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac) to add an exception for the app.
 
@@ -38,12 +41,17 @@ This will prompt you to enter your password to confirm adding an exception, and 
 </details>
 
 <details>
-<summary>4. 🔓🔓 Afterwards, the app will launch and prompt you for your password TWICE</summary>
+<summary>4. 🔓 Enter your password TWICE</summary>
+
+<br>
+Afterwards, the app will launch and prompt you for your password **TWICE**
 
 First password prompt:
+
 ![image](https://github.com/user-attachments/assets/6b228b6a-8319-4971-af8f-6a9d3d145fae)
 
 Second password prompt:
+
 ![image](https://github.com/user-attachments/assets/31be05cb-eeaf-4a36-96b6-7e62643bd32f)
 
 
@@ -51,10 +59,13 @@ Second password prompt:
 
 <details>
 <summary>
-5. ✅ Select the devices you would like to export by clicking on them in the list, and click "Confirm"
+5. ✅ Choose Devices to export to Android
 </summary>
 
-The app will show the list of devices that you can export to your Android device
+<br>
+The app will show the list of devices that you can export to your Android device.
+
+Select the devices you would like to export by clicking on them in the list, and click `Confirm`.
 
 
 ![image](https://github.com/user-attachments/assets/317ed65f-1e4f-41de-8cb1-55b10a944f90)
@@ -66,8 +77,13 @@ The app will show the list of devices that you can export to your Android device
 
 <details>
 <summary>
-6. 🗂️ Choose a file name and save the zip file somewhere, such that you can import it on your Android phone afterwards
+6. 🗂️ Save as zip file
 </summary>
+
+<br>
+Save the zip file somewhere, such that you can import it on your Android phone afterwards.
+
+You can e.g. upload this file to a Cloud Storage app like Google Drive, so that you can download it from the Cloud Storage app on your Android Phone for importing purposes.
 
 ![image](https://github.com/user-attachments/assets/00902c75-94d8-4fbe-81f6-1027aac61637)
 
@@ -75,7 +91,8 @@ The app will show the list of devices that you can export to your Android device
 
 
 
-Done! 
+Done! <br>
+
 
 To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
 
