@@ -1,6 +1,11 @@
 # Exporting AirTag Data from Mac
 
-There are 3 general strategies that can be used, the simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0) to generate an export zip for you.
+There are 2 general strategies that can be used:
+
+1. Use the MacOS UI Export Wizard
+2. Export the tags Manually 
+
+The simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0) to generate an export zip for you.
 
 Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
 
