@@ -1,1 +1,96 @@
-PLACEHOLDER
+# Exporting AirTag Data from Mac
+
+There are 3 general strategies that can be used, the simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0) to generate an export zip for you.
+
+Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
+
+
+## OpenTagViewer MacOS Export App (⭐ Recommended)
+
+You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0)
+
+### Installation + Usage:
+
+1. 📁 Download the [latest available zip file](https://github.com/parawanderer/OpenTagViewer/releases) named `OpenTagViewer-ExportWizardMacOS-<version>.zip`
+
+<details>
+<summary>2. 📁 Unzip the File</summary>
+
+![image](https://github.com/user-attachments/assets/de9019ab-051e-447f-b6fe-f577e3ff65d6)
+
+</details>
+
+<details>
+<summary>3. ⚠️ You will get a warning about the app coming from an "unknown developer"</summary>
+
+
+Follow [this official guide](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac) to add an exception for the app.
+
+![image](https://github.com/user-attachments/assets/1bb6dfc8-060f-4e2e-8d91-3d401c0cf1a3)
+
+![424820923-44481118-7130-4dbd-82f7-e196afaada4d](https://github.com/user-attachments/assets/93927530-2580-4e87-9269-b0a3a21c6f08)
+
+This will prompt you to enter your password to confirm adding an exception, and then confirm in a second popup box:
+
+![424821305-0f5f3ea1-fa56-4eba-8216-50bb1477bc1f](https://github.com/user-attachments/assets/9c637494-ebaf-42c3-9239-a81c25ffd596)
+
+
+</details>
+
+<details>
+<summary>4. 🔓🔓 Afterwards, the app will launch and prompt you for your password TWICE</summary>
+
+First password prompt:
+![image](https://github.com/user-attachments/assets/6b228b6a-8319-4971-af8f-6a9d3d145fae)
+
+Second password prompt:
+![image](https://github.com/user-attachments/assets/31be05cb-eeaf-4a36-96b6-7e62643bd32f)
+
+
+</details>
+
+<details>
+<summary>
+5. ✅ Select the devices you would like to export by clicking on them in the list, and click "Confirm"
+</summary>
+
+The app will show the list of devices that you can export to your Android device
+
+
+![image](https://github.com/user-attachments/assets/317ed65f-1e4f-41de-8cb1-55b10a944f90)
+
+![image](https://github.com/user-attachments/assets/87329748-36ee-4bb3-93d2-11c316597382)
+
+
+</details>
+
+<details>
+<summary>
+6. 🗂️ Choose a file name and save the zip file somewhere such that you can import it on your Android phone afterwards
+</summary>
+
+![image](https://github.com/user-attachments/assets/00902c75-94d8-4fbe-81f6-1027aac61637)
+
+</details
+
+
+
+Done! 
+
+To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
+
+## Extract Beacon Files using script and Compose Zip Manually
+
+The alternative to using the MacOS App is to compile a Zip file manually.
+
+A multitude of decoder scripts are available to decode the necessary data. 
+
+Some examples:
+
+- [`airtag_decryptor.py`](https://github.com/parawanderer/OpenTagViewer/tree/main/python#airtag_decryptorpy) -- the same script used by the MacOS App. 
+- [`airtag-decryptor.swift`](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8) by [airy10](https://gist.github.com/airy10) on which the above script is based
+- [`airtag-decryptor.swift`](https://gist.github.com/YeapGuy/f473de53c2a4e8978bc63217359ca1e4) by [Matus](https://gist.github.com/YeapGuy)
+
+After decrypting the files, you have to compose your own `.zip` file. The steps for doing that are described in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags)
+
+To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
