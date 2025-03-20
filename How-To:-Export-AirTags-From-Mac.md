@@ -17,6 +17,8 @@ You can install the app from [here](https://github.com/parawanderer/OpenTagViewe
 <summary>2. 📁 Unzip and run the app (double-click the OpenTagViewer icon)</summary>
 
 <br>
+After Unzipping, locate the app with the icon:
+
 ![image](https://github.com/user-attachments/assets/de9019ab-051e-447f-b6fe-f577e3ff65d6)
 
 </details>
