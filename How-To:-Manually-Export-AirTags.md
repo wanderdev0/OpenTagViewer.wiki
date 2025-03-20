@@ -111,8 +111,8 @@ From the folder that was created in step 2, copy all of the following files/fold
 2. Everything in the `OwnedBeacons` folder
 
 ```sh
-cp ~/plist_decrypt_output/OwnedBeacons  ~/my-exported-files
-cp ~/plist_decrypt_output/BeaconNamingRecord~/my-exported-files
+cp -r ~/plist_decrypt_output/OwnedBeacons  ~/my-exported-files
+cp -r ~/plist_decrypt_output/BeaconNamingRecord ~/my-exported-files
 ```
 Replace `~/plist_decrypt_output` with your decoded results output folder name.
 
