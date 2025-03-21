@@ -7,14 +7,13 @@ This wiki contains a summary of some good-to-know information when it comes to u
 
 To use the app at this point in time, you're going to need:
 
-- An Android phone with the `OpenTagViewer` app installed on it
+- Android phone with OpenTagViewer app installed
 - A (free) [Apple Account](https://account.apple.com/) with 2FA enabled either via `SMS` or `Trusted Device`
-  - You can easily create a "throwaway" account
 - One or more **AirTags**, which need to [already be registered with Apple via the iOS `FindMy` app](https://support.apple.com/en-us/101602#:~:text=Hold%20your%20AirTag%20near%20your,your%20AirTag%2C%20then%20tap%20Continue.)
   - Currently this requires somebody to have an `iOS` device (i.e. iPad or iPhone) to register them. 
   - This iOS device is only needed **once** during AirTag registration.
-  - The owner of some iOS device can also simply share "their" AirTags with your new Apple Account. 
-- A `Mac` or (free) `MacOS Virtual Machine` of MacOS version `Sonoma (14)` or **LOWER** (so: not MacOS `Sequoia (15)`!). 
+  - The owner of some iOS device can also simply share "their" AirTags with your (new) Apple Account after registering them.
+- A **Mac** or **MacOS Virtual Machine** of MacOS version `Sonoma (14)` or **LOWER** (so: not MacOS `Sequoia (15)`!). 
   - See [this page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags#prerequisites) for a reference of setting up a MacOS VM.
   - This `MacOS` device is only needed **once** to export details about the AirTags for the OpenTagViewer Android app.
 
