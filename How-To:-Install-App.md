@@ -10,6 +10,7 @@
 |-----|-----|-----|
 |![1_step](https://github.com/user-attachments/assets/44950745-7703-4326-94d4-ef605dce8a1f)|![2_step](https://github.com/user-attachments/assets/af37ccd1-e568-4344-9e70-b4b5241adaf1)|![3_step](https://github.com/user-attachments/assets/5a96b463-da42-4873-930d-551f07948a70)|
 
+<br>
 
 ## 2. 👤 Login to Apple Account
 
@@ -19,6 +20,7 @@ After installing the app, open it up for the first time
 |-----|-----|-----|
 |![5_step](https://github.com/user-attachments/assets/c85eb1ce-1128-4706-ac63-a2a9bc541c73)|![7_step](https://github.com/user-attachments/assets/ecd3a771-ffda-401f-84a0-64b17313eab8)|![8_step](https://github.com/user-attachments/assets/fd704a4e-be5f-4d0b-93be-3fcba4275b92)|
 
+<br>
 
 ## 3. 🏷️ Add your AirTags
 
