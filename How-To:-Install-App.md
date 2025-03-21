@@ -1,5 +1,7 @@
 # How to Install the OpenTagViewer App
 
+The steps involved in this process are as follows:
+
 1. ⬇️ Download & Install
 2. 👤 Login to Apple Account
 3. 🏷️ Add your AirTags
