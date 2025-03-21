@@ -4,7 +4,7 @@ The steps involved in this process are as follows:
 
 1. ⬇️ [Download & Install](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App#1-%EF%B8%8F-download--install)
 2. 👤 [Login to Apple Account](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App#2--login-to-apple-account)
-3. 🏷️ Add your AirTags
+3. 🏷️ [Add your AirTags](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App#3-%EF%B8%8F-add-your-airtags)
 
 ## 1. ⬇️ Download & Install
 
