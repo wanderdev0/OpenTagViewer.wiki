@@ -7,7 +7,7 @@ There are 2 general strategies that can be used:
 
 The simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0) to generate an export zip for you.
 
-Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
+Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App)
 
 -------------
 
