@@ -14,7 +14,7 @@ To use the app at this point in time, you're going to need:
   - This iOS device is only needed **once** during AirTag registration.
   - The owner of some iOS device can also simply share "their" AirTags with your (new) Apple Account after registering them.
 - A **Mac** or **MacOS Virtual Machine** of MacOS/OSX version `Sonoma (14)` or **LOWER** (so: not MacOS `Sequoia (15)`!). 
-  - Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux
+  - Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free
   - This Mac is only needed **once** to export details about the AirTags for import into the Android App
 
 
