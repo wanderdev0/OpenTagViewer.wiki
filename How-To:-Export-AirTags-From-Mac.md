@@ -122,6 +122,6 @@ Some examples:
 - [`airtag-decryptor.swift`](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8) by [airy10](https://gist.github.com/airy10) on which the above script is based
 - [`airtag-decryptor.swift`](https://gist.github.com/YeapGuy/f473de53c2a4e8978bc63217359ca1e4) by [Matus](https://gist.github.com/YeapGuy)
 
-After decrypting the files, you have to compose your own `.zip` file. The steps for doing that are described in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags)
+After decrypting the files, you have to compose your own `.zip` file. The steps for doing that are described in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App)
 
-To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
+To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App)
