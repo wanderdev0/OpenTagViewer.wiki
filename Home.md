@@ -23,7 +23,7 @@ To use the app at this point in time, you're going to need:
 1. Install the OpenTagViewer Android app on your phone
 2. Choose an [Anisette Server](https://docs.sidestore.io/docs/advanced/anisette/) (you can [change this later](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server))
    - If you want to set up your own custom Anisette server, see [📖this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Your-Own-Anisette-Server)
-3. Log in to the Apple Account with its email and password on the login page
+3. Log in to your [Apple Account](https://account.apple.com/) in the app
    - You will likely be prompted to enter your 2FA code the first time you connect to the chosen Anisette server
    - Only `SMS` and `Trusted Device` authentication is currently possible
 4. Generate an export `.zip` file by using the [MacOS Exporter Tool](https://github.com/parawanderer/OpenTagViewer/releases) as explained in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#opentagviewer-macos-export-app--recommended)
