@@ -8,7 +8,7 @@ The steps involved in this process are as follows:
 
 ## 1. ⬇️ Download & Install
 
-| 1a. Navigate to the [Releases page](https://github.com/parawanderer/OpenTagViewer/releases) on your Android Phone, and download the `.apk` file for latest version of the App: `OpenTagViewer-<version>.apk` | 1b. Navigate to your `Downloads` folder and click on the downloaded `OpenTagViewer-v<version>.apk` listing | 1c. Choose the "`Install`" option |
+| 1a. Navigate to the [Releases page](https://github.com/parawanderer/OpenTagViewer/releases?q=%22android-app%22&expanded=true) on your Android Phone, and download the `.apk` file for latest version of the App: `OpenTagViewer-<version>.apk` | 1b. Navigate to your `Downloads` folder and click on the downloaded `OpenTagViewer-v<version>.apk` listing | 1c. Choose the "`Install`" option |
 |-----|-----|-----|
 |![1_step](https://github.com/user-attachments/assets/44950745-7703-4326-94d4-ef605dce8a1f)|![2_step](https://github.com/user-attachments/assets/af37ccd1-e568-4344-9e70-b4b5241adaf1)|![3_step](https://github.com/user-attachments/assets/5a96b463-da42-4873-930d-551f07948a70)|
 
