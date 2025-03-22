@@ -94,7 +94,7 @@ Only <code>SMS</code> and <code>Trusted Device</code> authentication is currentl
 </summary>
 
 <br>
-👉 How to do this is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#opentagviewer-macos-export-app--recommended">📖 this wiki page</a>
+👉 How to do this is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac">📖 this wiki page</a>
 </details>
 
 <details>
@@ -103,7 +103,7 @@ Only <code>SMS</code> and <code>Trusted Device</code> authentication is currentl
 </summary>
 
 <br>
-👉 The process of importing the <code>.zip</code> is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App">📖 this wiki page</a>
+👉 The process of importing the <code>.zip</code> is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App">📖 this wiki page</a>
 </details>
 
 <details>
