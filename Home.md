@@ -7,25 +7,110 @@ This wiki contains a summary of some good-to-know information when it comes to u
 
 To use the app at this point in time, you're going to need:
 
-- Android phone with [OpenTagViewer app installed](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App)
-- A (free) [Apple Account](https://account.apple.com/) with 2FA enabled either via `SMS` or `Trusted Device`
-- One or more **AirTags**, which need to [already be registered with Apple via the iOS `FindMy` app](https://support.apple.com/en-us/101602#:~:text=Hold%20your%20AirTag%20near%20your,your%20AirTag%2C%20then%20tap%20Continue.)
-  - Currently this requires somebody to have an `iOS` device (i.e. iPad or iPhone) to register them. 
-  - This iOS device is only needed **once** during AirTag registration.
-  - The owner of some iOS device can also simply share "their" AirTags with your (new) Apple Account after registering them.
-- A **Mac** or **MacOS Virtual Machine** of MacOS/OSX version `Sonoma (14)` or **LOWER** (so: not MacOS `Sequoia (15)`!). 
-  - Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free
-  - This Mac is only needed **once** to export details about the AirTags for import into the Android App
+<details>
+<summary>
+Android phone with <a href="https://github.com/parawanderer/OpenTagViewer/releases?q=%22android-app%22&expanded=true">OpenTagViewer app</a> installed
+</summary>
+
+<br>
+
+👉 You can find back installation instructions <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App">here</a>
+</details>
+
+<details>
+<summary>
+A (free) <a href="https://account.apple.com/">Apple Account</a> with 2FA enabled either via <code>SMS</code> or <code>Trusted Device</code>
+</summary>
+
+<br>
+⚠️ Note that other 2FA authentication modes are not currently supported.
+
+You may choose to create a "throwaway" Apple account for this purpose as well, however the Apple account needs to have your AirTags shared with it.
+</details>
+
+<details>
+<summary>
+One or more <b>AirTags</b>, which need to <a href="https://support.apple.com/en-us/101602#:~:text=Hold%20your%20AirTag%20near%20your,your%20AirTag%2C%20then%20tap%20Continue.">already be registered with Apple via the iOS <code>FindMy</code> app</a>
+</summary>
+
+<br>
+<ul>
+<li>Currently registration of AirTags requires somebody to have an <code>iOS</code> device (i.e. iPad or iPhone) to register them with Apple</li>
+<li>This iOS device is only needed <b>once</b> during AirTag registration</li>
+<li>The owner of some iOS device can also simply share "their" AirTags with your (new) Apple Account after registering them</li>
+</ul>
+</details>
+
+<details>
+<summary>
+A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b> of MacOS version <code>Sonoma (14)</code> or <code>LOWER</code> (so: not MacOS <code>Sequoia (15)+</code>!)
+</summary>
+
+<br>
+<ul>
+<li>Check out the project: <a href="https://github.com/sickcodes/Docker-OSX">sickcodes/Docker-OSX</a>, which allows you to set up a <code>MacOS Sonoma (14)</code> VM for free</li>
+<li>This Mac is only needed <b>once</b> to export details about the AirTags for import into the Android App</li>
+</ul>
+</details>
 
 
 ##  How to set everything up 🏃
 
-1. Install the [OpenTagViewer Android app](https://github.com/parawanderer/OpenTagViewer/releases?q=%22android-app%22&expanded=true) on your phone
-2. Choose an [Anisette Server](https://docs.sidestore.io/docs/advanced/anisette/) (you can [change this later](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server))
-   - If you want to set up your own custom Anisette server, see [📖this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Your-Own-Anisette-Server)
-3. Log in to your [Apple Account](https://account.apple.com/) in the app
-   - You will likely be prompted to enter your 2FA code the first time you connect to the chosen Anisette server
-   - Only `SMS` and `Trusted Device` authentication is currently possible
-4. Generate an export `.zip` file by using the [MacOS Exporter Tool](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true) as explained in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#opentagviewer-macos-export-app--recommended)
-5. Import the `.zip` file in the OpenTagViewer UI as explained in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App)
-6. Profit! You will now be able to track your AirTags on your Android phone indefinitely
+<details>
+<summary>
+1. Install the <a href="https://github.com/parawanderer/OpenTagViewer/releases?q=%22android-app%22&expanded=true">OpenTagViewer Android app</a> on your phone 📲
+</summary>
+
+<br>
+
+👉 You can find back installation instructions <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App">here</a>
+</details>
+
+<details>
+<summary>
+2. Choose an <a href="https://docs.sidestore.io/docs/advanced/anisette/">Anisette Server</a> (you can <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server">change this later</a>) 🛜
+</summary>
+
+<br>
+
+👉 If you want to set up your own custom Anisette server, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Your-Own-Anisette-Server">📖this wiki page</a>
+</details>
+
+<details>
+<summary>
+3. Log in to your Apple Account in the app 🍎
+</summary>
+
+<br>
+
+You will likely be prompted to enter your 2FA code the first time you connect to the chosen Anisette server.
+
+Only <code>SMS</code> and <code>Trusted Device</code> authentication is currently available.
+</details>
+
+<details>
+<summary>
+4. Generate an export <code>.zip</code> file by using the <a href="https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true">MacOS Exporter Tool</a> 🧑‍💻
+</summary>
+
+<br>
+👉 How to do this is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#opentagviewer-macos-export-app--recommended">📖 this wiki page</a>
+</details>
+
+<details>
+<summary>
+5. Import the <code>.zip</code> file in the OpenTagViewer UI 📁
+</summary>
+
+<br>
+👉 The process of importing the <code>.zip</code> is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App">📖 this wiki page</a>
+</details>
+
+<details>
+<summary>
+6. Profit! 🏆
+</summary>
+
+<br>
+You will now be able to track your AirTags on your Android phone indefinitely! 🎉🎉
+</details>
