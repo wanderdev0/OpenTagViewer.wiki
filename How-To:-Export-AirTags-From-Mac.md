@@ -108,7 +108,7 @@ You can e.g. upload this file to a Cloud Storage app like Google Drive, so that 
 Done! <br>
 
 
-To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
+To import it in the app, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App">📖 this wiki page</a>
 
 ## Extract AirTag data and create zip file Manually
 
@@ -124,4 +124,4 @@ Some examples:
 
 After decrypting the files, you have to compose your own `.zip` file. The steps for doing that are described in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App)
 
-To import it in the app, see [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-File-In-App)
+To import it in the app, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App">📖 this wiki page</a>
