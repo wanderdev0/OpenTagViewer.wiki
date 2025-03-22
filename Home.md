@@ -26,6 +26,6 @@ To use the app at this point in time, you're going to need:
 3. Log in to your [Apple Account](https://account.apple.com/) in the app
    - You will likely be prompted to enter your 2FA code the first time you connect to the chosen Anisette server
    - Only `SMS` and `Trusted Device` authentication is currently possible
-4. Generate an export `.zip` file by using the [MacOS Exporter Tool](https://github.com/parawanderer/OpenTagViewer/releases) as explained in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#opentagviewer-macos-export-app--recommended)
+4. Generate an export `.zip` file by using the [MacOS Exporter Tool](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true) as explained in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#opentagviewer-macos-export-app--recommended)
 5. Import the `.zip` file in the OpenTagViewer UI as explained in [📖 this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App)
 6. Profit! You will now be able to track your AirTags on your Android phone indefinitely
