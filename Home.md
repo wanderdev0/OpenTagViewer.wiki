@@ -114,3 +114,5 @@ Only <code>SMS</code> and <code>Trusted Device</code> authentication is currentl
 <br>
 You will now be able to track your AirTags on your Android phone indefinitely! 🎉🎉
 </details>
+
+In cases of issues or bugs, feel free to open an `Issue` on [this page](https://github.com/parawanderer/OpenTagViewer/issues/new)
