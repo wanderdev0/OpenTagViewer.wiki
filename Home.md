@@ -20,7 +20,7 @@ To use the app at this point in time, you're going to need:
 
 ##  How to set everything up 🏃
 
-1. Install the OpenTagViewer Android app on your phone
+1. Install the [OpenTagViewer Android app](https://github.com/parawanderer/OpenTagViewer/releases?q=%22android-app%22&expanded=true) on your phone
 2. Choose an [Anisette Server](https://docs.sidestore.io/docs/advanced/anisette/) (you can [change this later](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server))
    - If you want to set up your own custom Anisette server, see [📖this wiki page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Your-Own-Anisette-Server)
 3. Log in to your [Apple Account](https://account.apple.com/) in the app
