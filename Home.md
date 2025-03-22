@@ -56,6 +56,7 @@ A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b> of MacOS version <code>Sonoma (
 </ul>
 </details>
 
+<br>
 
 ##  How to set everything up 🏃
 
