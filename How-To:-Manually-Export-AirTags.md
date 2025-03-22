@@ -193,4 +193,4 @@ This `.zip` can now be imported inside of the OpenTagViewer app.
 
 ### 6. Import inside App 📱
 
-👉 See [this](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export%E2%80%90Zip-In-App) wiki page
+👉 See [this](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App) wiki page
