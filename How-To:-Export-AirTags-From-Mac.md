@@ -9,6 +9,12 @@ The simplest of which is [using the MacOS Export App](https://github.com/parawan
 
 Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App)
 
+#### A note on why this is needed
+
+What this process achieves is that it uses the Mac's cache files (that are stored on disk) to get access to the private key that is needed to query Apple's FindMy network for details about the AirTag. Currently this is the best known way to get these private keys, because no public API has been made available by Apple for interacting with the FindMy network in any way. 
+
+But if in the future a better means of obtaining the keys becomes available, this will be sure to be incorporated in the app to skip this rather cumbersome step.
+
 -------------
 
 ### Prerequisites
