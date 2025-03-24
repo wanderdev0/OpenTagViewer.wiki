@@ -25,6 +25,8 @@ Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker
 
 ## MacOS Export Wizard (⭐ Recommended)
 
+This is recommended simply because this process should take less work/time when using this Wizard. 
+
 You can install the app from [here](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true)
 
 ### Installation + Usage:
