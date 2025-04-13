@@ -142,9 +142,9 @@ A multitude of decoder scripts are available to decode the necessary data.
 Some examples:
 
 - Repo [`pajowu/beaconstorekey-extractor`](https://github.com/pajowu/beaconstorekey-extractor) for `MacOS 15+`
-- [`airtag_decryptor.py`](https://github.com/parawanderer/OpenTagViewer/tree/main/python#airtag_decryptorpy) -- the same script used by the MacOS Export Wizard. 
-- [`airtag-decryptor.swift`](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8) by [airy10](https://gist.github.com/airy10) on which the above script is based
-- [`airtag-decryptor.swift`](https://gist.github.com/YeapGuy/f473de53c2a4e8978bc63217359ca1e4) by [Matus](https://gist.github.com/YeapGuy)
+- [`airtag_decryptor.py`](https://github.com/parawanderer/OpenTagViewer/tree/main/python#airtag_decryptorpy) -- the same script used by the MacOS Export Wizard (`MacOS <= 14`). 
+- [`airtag-decryptor.swift`](https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8) by [airy10](https://gist.github.com/airy10) on which the above script is based (`MacOS <= 14`)
+- [`airtag-decryptor.swift`](https://gist.github.com/YeapGuy/f473de53c2a4e8978bc63217359ca1e4) by [Matus](https://gist.github.com/YeapGuy) (`MacOS <= 14`)
 
 After decrypting the files, you have to compose your own `.zip` file. The steps for doing that are described in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags">📖 this wiki page</a>
 
