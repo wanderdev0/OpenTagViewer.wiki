@@ -43,19 +43,19 @@ One or more <b>AirTags</b>, which need to <a href="https://support.apple.com/en-
 
 <br>
 <ul>
-<li>Non-Apple produced tags are supported -- anything that is officially supported by FindMy is supported</li>
+<li>☑️ Non-Apple produced tags are supported -- anything that is officially supported by FindMy is supported</li>
 <li>Currently registration of AirTags requires somebody to have an <code>iOS</code> device (i.e. iPad or iPhone) to register them with Apple</li>
-<li>This iOS device is only needed <b>once</b> during AirTag registration.</li>
+<li>This iOS device is only needed <b>once</b> during AirTag registration</li>
 <li>You need to plan the currently logged in account on the iOS device carefully (you may choose to switch to another account after the initial registration)!</li>
 <li>You will need to log in to the <b>same</b> Apple account you used to register them later (<a href="https://github.com/parawanderer/OpenTagViewer/issues/6">issue #6</a>)</li>
-<li>You can share your AirTags with (your) other Apple accounts via the FindMy app -- this works as it would usually with Apple devices</li>
+<li>You can still share your AirTags with (your) other Apple accounts via the FindMy app -- this works as it would usually with Apple devices</li>
 <li>If you want to share your AirTags with other Android/OpenTagViewer users, you will need to share your "export zip" with them (see below)</li>
 </ul>
 </details>
 
 <details>
 <summary>
-A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b> of MacOS version <code>Sonoma (14)</code> or <code>LOWER</code> (so: not MacOS <code>Sequoia (15)+</code>!)
+A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b>
 </summary>
 
 <br>
