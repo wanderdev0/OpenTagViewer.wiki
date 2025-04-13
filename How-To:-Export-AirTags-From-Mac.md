@@ -135,7 +135,7 @@ If you'd like to share your devices with other people using this OpenTagViewer a
 
 ## Extract AirTag data and create zip file Manually
 
-The alternative to using the MacOS App is to compile a Zip file manually.
+The alternative to using the MacOS App is to compile a Zip file manually. This is the only option if you are on `MacOS 15+`.
 
 A multitude of decoder scripts are available to decode the necessary data. 
 
