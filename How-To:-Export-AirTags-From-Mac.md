@@ -122,7 +122,14 @@ You can e.g. upload this file to a Cloud Storage app like Google Drive, so that 
 Done! <br>
 
 
-To import it in the app, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App">📖 this wiki page</a>
+To import it in the app, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App">📖 this wiki page</a>.
+If you'd like to share your devices with other people using this OpenTagViewer app, you can share this same `.zip` with them. 
+
+> [!IMPORTANT]  
+> If you'd like to share your AirTags with other people using the `OpenTagViewer` app, then you can share the same `.zip` file with them -- they will be able to see all the same devices you chose to export via the app. 
+>
+> Ensure you only share your export `.zip` with trusted people, as the export contains everything needed to permanently track your AirTags, unless you reset them.
+
 
 ## Extract AirTag data and create zip file Manually
 
