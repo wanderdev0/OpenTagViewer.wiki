@@ -11,6 +11,11 @@ A `Mac` or `MacOS VM` with Operating System version **AT MOST** `Sonoma (14)`, w
 
 Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux.
 
+> [!IMPORTANT]  
+> Note that in practice it is currently only known how to obtain the key information for AirTags belonging to the Apple Account that you are currently logged in as on your MacOS machine. In practice this means that you'll need to (temporarily) log in as the Apple Account that you used to register your AirTags on iOS. 
+> 
+> The reason for this is that you will only get `OwnedBeacons` records for devices that the current Apple ID owns. For "Shared" devices that the current Apple ID does not own but were shared with the account via FindMy by the true owner account do not produce the same files (they produce `SharedBeacons` instead) which are missing the necessary keys to query the Apple network. (See [issue #6](https://github.com/parawanderer/OpenTagViewer/issues/6))
+
 
 ## Process
 
