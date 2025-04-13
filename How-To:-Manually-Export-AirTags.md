@@ -11,8 +11,10 @@ A `Mac` or `MacOS VM` with Operating System version **AT MOST** `Sonoma (14)`, w
 
 Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux.
 
+**OR** you can use `MacOS 15` in combination with this script/repo: [pajowu/beaconstorekey-extractor](https://github.com/pajowu/beaconstorekey-extractor)
+
 > [!IMPORTANT]  
-> Note that in practice it is currently only known how to obtain the key information for AirTags belonging to the Apple Account that you are currently logged in as on your MacOS machine. In practice this means that you'll need to (temporarily) log in as the Apple Account that you used to register your AirTags on iOS. 
+> Note that in practice it is currently only known how to obtain the key information for AirTags belonging to the Apple Account that you are currently logged in as on your MacOS machine. In practice this means that you'll need to (temporarily) log in as the Apple Account that you used to register your AirTags on iOS (i.e. the "Owner" account). 
 > 
 > The reason for this is that you will only get `OwnedBeacons` records for devices that the current Apple ID owns. For "Shared" devices that the current Apple ID does not own but were shared with the account via FindMy by the true owner account do not produce the same files (they produce `SharedBeacons` instead) which are missing the necessary keys to query the Apple network. (See [issue #6](https://github.com/parawanderer/OpenTagViewer/issues/6))
 
@@ -32,7 +34,7 @@ Summarized:
 ### 1. Download & Run Script ⬇️
 
 <details>
-<summary><b>Option 1: 🐦 Swift Script</b></summary>
+<summary><b>Option 1: 🐦 Swift Script (MacOS <= 14)</b></summary>
 
 <br>
 Download this script: <a href="https://gist.github.com/airy10/5205dc851fbd0715fcd7a5cdde25e7c8">airtag-decryptor.swift</a>. 
@@ -49,7 +51,7 @@ swift airtag-decryptor.swift
 ```
 </details>
 <details>
-<summary><b>Option 2: 🐍 Python Script</b></summary>
+<summary><b>Option 2: 🐍 Python Script (MacOS <= 14)</b></summary>
 
 <br>
 Alternatively to Swift, <a href=https://github.com/parawanderer/OpenTagViewer/tree/main/python#-python-utility-scripts">this python script</a> can be used too, which will do a very similar job.
@@ -74,6 +76,17 @@ python airtag_decryptor.py
 
 The results will be output to `~/plist_decrypt_output` by default. This folder will open when the export completes successfully!
 
+
+</details>
+
+<details>
+<summary><b>Option 3: 🐦 Swift Script (MacOS >= 15)</b></summary>
+
+<br>
+
+For MacOS `>= 15` you can export your data by follow the approach explained in <a href="https://github.com/pajowu/beaconstorekey-extractor">this repo</a> to extract the necessary data for your AirTags. Unlike the two approaches above, this will require disabling MacOS security features temporarily and rebooting a few times. 
+
+The final script that you will execute will open a folder containing the decrypted files.
 
 </details>
 
