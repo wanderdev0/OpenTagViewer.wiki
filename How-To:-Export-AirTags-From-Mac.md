@@ -23,7 +23,7 @@ A `Mac` or `MacOS VM` with Operating System version **AT MOST** `Sonoma (14)`, w
 
 Check out the project [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) which allows you to set up a `MacOS Sonoma (14)` VM for free on Windows or Linux.
 
-**OR** use the manual approach and check out the "Extract AirTag data and create zip file Manually" section if you want to use `MacOS 15+`.
+**OR** use the manual approach and check out the "[Extract AirTag data and create zip file Manually](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#extract-airtag-data-and-create-zip-file-manually)" section if you want to use `MacOS 15+`.
 
 
 > [!IMPORTANT]  
