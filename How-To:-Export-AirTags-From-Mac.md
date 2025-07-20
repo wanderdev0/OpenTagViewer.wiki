@@ -41,7 +41,23 @@ You can install the app from [here](https://github.com/parawanderer/OpenTagViewe
 
 ### Installation + Usage:
 
-1. 📁 Download the [latest available zip](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true) named `OpenTagViewer-ExportWizardMacOS-<version>.zip`
+<details>
+<summary>1. 📁 Download the <a href="https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true" target="_blank">latest available zip</a> named <code>OpenTagViewer-ExportWizardMacOS-&lt;version&gt;-&lt;arch&gt;.zip</code></summary>
+<br>
+
+You will want to select the correct app for your Architecture:
+
+- Choose `ARM64` for Apple Silicon architectures `M1`/`M2`/`M3`/... (probably what you have if you bought a Sonoma Mac)
+- Choose `X64` for Intel architectures `x86_64` (probably what you have if you're using QEMU or an old upgraded Mac)
+
+![image](https://github.com/user-attachments/assets/a5a46534-4a0f-4b95-b16b-eaae38d74ece)
+
+You can also try downloading **both**, and you will see which version is compatible in the UI after unzipping the file on your Mac:
+
+![image](https://github.com/user-attachments/assets/d25c26bd-a5d0-4d95-b080-9a50a7e0ae5c)
+
+
+</details>
 
 <details>
 <summary>2. 📁 Unzip and run the app (double-click the OpenTagViewer icon)</summary>
