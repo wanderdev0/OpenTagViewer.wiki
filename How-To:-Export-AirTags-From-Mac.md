@@ -89,18 +89,14 @@ This will prompt you to enter your password to confirm adding an exception, and 
 </details>
 
 <details>
-<summary>4. 🔓 Enter your password TWICE</summary>
+<summary>4. 🔓 Enter your password when prompted</summary>
 
 <br>
-Afterwards, the app will launch and prompt you for your password **TWICE**
+Afterwards, the app will launch and prompt you for your password:
 
-First password prompt:
 
 ![image](https://github.com/user-attachments/assets/6b228b6a-8319-4971-af8f-6a9d3d145fae)
 
-Second password prompt:
-
-![image](https://github.com/user-attachments/assets/31be05cb-eeaf-4a36-96b6-7e62643bd32f)
 
 
 </details>
