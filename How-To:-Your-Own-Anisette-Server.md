@@ -37,7 +37,7 @@ However, note that a credit card is required for this solution, as you have to a
         - vCPUs: `1/2` (Oracle has a weird definition for this, technically I got `1 OCPU` but they claim this is teh same as `2` vCPUs. More [here](https://blogs.oracle.com/cloud-infrastructure/post/vcpu-and-ocpu-pricing-information))
         - Disk: `df -h` says `45GB` (this is probably a HDD, in the UI it is "Block Storage only". This is whatever the default free option is)
 
-2. Pointed a subdomain at it (Setup a new DNS `A` record to the VPS).
+2. (Optional) Pointed a subdomain at it (Setup a new DNS `A` record to the VPS).
     - I personally use [Cloudflare's Nameservers/DNS manager](https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-dns-records/) because I set this up ages ago. I think you can still use this for free these days.
 3. Installed docker on the VPS (follow [this](https://docs.docker.com/engine/install/ubuntu/) official guide up until the `Hello World` test)
 4. Follow the "[Server Setup](https://github.com/dchristl/macless-haystack?tab=readme-ov-file#server-setup)" step from the [macless-haystack project](https://github.com/dchristl/macless-haystack?tab=readme-ov-file#server-setup)
