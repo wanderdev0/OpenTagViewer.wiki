@@ -151,7 +151,8 @@ exportTimestamp: <go to this page: https://currentmillis.com/ and copy the big n
 1. Replace `<your name goes here>` with your name: e.g. `shane@wander.dev`
 2. Replace `<go to this page: https://currentmillis.com/ and copy the big number starting in 17423...>` with the Unix Time in Milliseconds. You can get this number from this website: [currentmillis.com](https://currentmillis.com/)
 
-Example content looks like this:
+<details>
+<summary>Example content looks like this</summary>
 
 ```yaml
 version: 1.0.0
@@ -159,6 +160,8 @@ via: Manually Created Zip File Following Wiki Guide
 sourceUser: shane@wander.dev
 exportTimestamp: 1742348341938
 ```
+
+</details>
 
 Here's a convenient shell command to create this file for you:
 
