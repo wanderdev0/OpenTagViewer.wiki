@@ -66,7 +66,7 @@ pip install pycryptodome
 
 You can then get the script:
 ```sh
-wget https://raw.githubusercontent.com/parawanderer/OpenTagViewer/refs/heads/main/python/airtag_decryptor.py
+wget https://raw.githubusercontent.com/parawanderer/OpenTagViewer/refs/heads/main/python/main/airtag_decryptor.py
 ```
 
 And execute it:
