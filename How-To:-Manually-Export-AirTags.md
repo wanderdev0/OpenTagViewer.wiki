@@ -71,7 +71,7 @@ wget https://raw.githubusercontent.com/parawanderer/OpenTagViewer/refs/heads/mai
 
 And execute it:
 ```sh
-python airtag_decryptor.py
+python airtag_decryptor.py --rename-legacy
 ```
 
 The results will be output to `~/plist_decrypt_output` by default. This folder will open when the export completes successfully!
