@@ -1,0 +1,1 @@
+This page is an index for configuring and using alternative map providers with the app, in case clarification notes are needed per provider.
