@@ -124,10 +124,12 @@ mkdir ~/my-exported-files
 
 #### Copy Needed Folders
 
-From the folder that was created in step 2, copy all of the following files/folders into your `my-exported-files` folder (you can ignore all the other folders like `BeaconEstimatedLocation`, `CKTokens`, `KeyAlignmentRecords`, etc.):
+From the folder that was created in step 2, copy all of the following files/folders into your `my-exported-files` folder (you can ignore all the other folders like `BeaconEstimatedLocation`, `CKTokens`, etc.):
 
-1. Everything in the `BeaconNamingRecord` folder
-2. Everything in the `OwnedBeacons` folder
+1. `BeaconNamingRecord`
+2. `OwnedBeacons`
+3. `KeyAlignmentRecords` (**optional, but recommended.** This holds the last rolling-key position macOS observed for each tag. Without it the app has to search from the tag's pairing date on its first lookup, which for an older tag can mean tens of thousands of key lookups against Apple's servers. With it, the first lookup is quick. Decrypt these the same way as the others, so you end up with `KeyAlignmentRecords/<uuid>/<uuid>.plist`. Not every tag will have one, just copy whatever is there)
+
 
 ```sh
 cp -r ~/plist_decrypt_output/OwnedBeacons  ~/my-exported-files
