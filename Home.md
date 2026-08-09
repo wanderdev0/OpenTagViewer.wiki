@@ -86,7 +86,7 @@ A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b>
 
 <br>
 
-👉 If you want to set up your own custom Anisette server, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Your-Own-Anisette-Server">📖this wiki page</a>
+👉 If you want to set up your own custom Anisette server, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server">📖this wiki page</a>
 </details>
 
 <details>
