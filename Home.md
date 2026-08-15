@@ -32,7 +32,7 @@ You may choose to create a "throwaway" Apple account for this purpose as well. H
 <ul>
 <li>You need to use this same Apple account while registering the AirTags from an iOS device, making this account the "Owner" (see <a href="https://github.com/parawanderer/OpenTagViewer/issues/6">issue #6</a>)</li>
 <li>You can still share the AirTags to (your) other Apple accounts using the "Share this Device" feature in any of the official FindMy apps </li>
-<li>The Apple account you choose to use must be the account that you will use on the MacOS machine while exporting the tags (you could log in to the account temporarily).</li>
+<li>The Apple account you choose to use must be the account that owns the tags — it is the one you sign the exporter in with (or the one your Mac is signed into, on macOS 14 or older).</li>
 </ul>
 </details>
 
@@ -55,13 +55,14 @@ One or more <b>AirTags</b>, which need to <a href="https://support.apple.com/en-
 
 <details>
 <summary>
-A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b>
+A computer to run the exporter on — <b>any</b> computer, since exporter <code>1.1.0</code>
 </summary>
 
 <br>
 <ul>
-<li>Check out the project: <a href="https://github.com/sickcodes/Docker-OSX">sickcodes/Docker-OSX</a>, which allows you to set up a <code>MacOS Sonoma (14)</code> VM for free</li>
-<li>This Mac is only needed <b>once*</b> to export details about the AirTags for import into the Android App (unless you decouple/reset and re-register the AirTags. Then you will have to complete this process over. This would be an intentional action you take via the FindMy app on an iOS or MacOS device)</li>
+<li><b>Windows, Linux or a Mac.</b> A Mac used to be required, because the exporter read files that only exist on macOS. It reads the same records out of iCloud now, so no Apple hardware is needed at any point.</li>
+<li>You will need <b>the screen-lock passcode of one of your Apple devices</b> — its PIN, or a Mac's login password. Not your Apple ID password. (On macOS 14 or older, not even that: the exporter reads that Mac's own files and never signs in.)</li>
+<li>This is only needed <b>once*</b>, to export details about the AirTags for import into the Android App — unless you decouple/reset and re-register the AirTags, which is a deliberate action taken from the FindMy app on an iOS or MacOS device.</li>
 </ul>
 </details>
 
@@ -81,38 +82,28 @@ A <b>Mac</b> or <b>MacOS/OSX Virtual Machine</b>
 
 <details>
 <summary>
-2. Choose an <a href="https://docs.sidestore.io/docs/advanced/anisette/">Anisette Server</a> (you can <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server">change this later</a>) 🛜
+2. Log in to your Apple Account in the app 🍎
 </summary>
 
 <br>
 
-👉 If you want to set up your own custom Anisette server, see <a href="https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server">📖this wiki page</a>
-</details>
-
-<details>
-<summary>
-3. Log in to your Apple Account in the app 🍎
-</summary>
-
-<br>
-
-You will likely be prompted to enter your 2FA code the first time you connect to the chosen Anisette server.
+You will likely be prompted to enter your 2FA code the first time you log in.
 
 Only <code>SMS</code> and <code>Trusted Device</code> authentication is currently available.
 </details>
 
 <details>
 <summary>
-4. Generate an export <code>.zip</code> file by using the <a href="https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true">MacOS Exporter Tool</a> 🧑‍💻
+3. Generate an export <code>.zip</code> file by using the <a href="https://github.com/parawanderer/OpenTagViewer/releases?q=exporter&expanded=true">Exporter Tool</a> 🧑‍💻
 </summary>
 
 <br>
-👉 How to do this is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac">📖 this wiki page</a>
+👉 How to do this is explained in <a href="https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags">📖 this wiki page</a>
 </details>
 
 <details>
 <summary>
-5. Import the <code>.zip</code> file in the OpenTagViewer UI 📁
+4. Import the <code>.zip</code> file in the OpenTagViewer UI 📁
 </summary>
 
 <br>
