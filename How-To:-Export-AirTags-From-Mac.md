@@ -23,7 +23,7 @@ There are 2 general strategies that can be used:
 1. [Use the MacOS UI Export Wizard](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#macos-export-wizard--recommended) (Recommended)
 2. [Export the tags Manually](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac#extract-airtag-data-and-create-zip-file-manually)
 
-The simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases/tag/macos-exporter-v1.0.0) to generate an export zip for you.
+The simplest of which is [using the MacOS Export App](https://github.com/parawanderer/OpenTagViewer/releases?q=macos-exporter&expanded=true) to generate an export zip for you.
 
 Import steps for inside of the Android App can be found back [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App)
 
