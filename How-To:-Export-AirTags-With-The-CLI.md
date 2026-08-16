@@ -89,7 +89,86 @@ Finally it writes the zip and tells you where. Move it to your phone and
 | `--source-user` | What the recipient sees as "exported by". Defaults to your machine's username |
 | `--accept-terms` | Agree to pending iCloud terms without displaying them |
 | `--anisette-url` | Use a remote Anisette server instead of running one locally |
-| `-v` / `-vv` | Show what it is doing. `-vv` includes the CloudKit and keychain steps — **this is what to attach to a bug report** |
+| `-v` / `-vv` | Show what it is doing. `-vv` includes the CloudKit and keychain steps — **this is what to attach to a bug report**, after reading the warning below |
+
+> [!CAUTION]
+> **Read `-v` or `-vv` output before you paste it anywhere, and strip anything that identifies
+> you.** It is written for debugging, not for publishing, and it names real things:
+>
+> - **Your devices, by name, model and serial number.** Escrow records are described the way a
+>   person recognises them, so a line reading "Paula's iPhone, iPhone14,2, serial F2L…" is normal.
+> - **Keychain item attributes, exactly as Apple stores them**, including their account and label
+>   fields.
+> - **Peer identifiers** for every device in your account's trust circle. Pseudonymous, but stable
+>   and unique to you.
+>
+> No key, password or passcode is logged, and payloads appear only as byte counts. But **nobody
+> can promise a given identifier never reaches the output**: the text comes from a library reading
+> Apple's own structures, and a field that is harmless on one account may not be on another. The
+> CLI prints this same warning, in red, whenever you turn logging on.
+
+---
+
+## Running it from a script ⚙️
+
+> [!IMPORTANT]
+> **Sign in by hand at least once first.** That run registers this machine as a device on your
+> Apple account and remembers it, so later runs usually go straight through with no verification
+> code. Until it has happened the run cannot be unattended — Apple sends a code to your phone and
+> something has to type it.
+
+After that, every other answer can be supplied up front:
+
+```shell
+export OPENTAGVIEWER_APPLE_PASSWORD='...'
+export OPENTAGVIEWER_DEVICE_PASSCODE='...'
+
+uv run python -m exporter.cli \
+  --non-interactive \
+  --apple-id me@example.com \
+  --device F2LX9Q \
+  --all-tags \
+  --no-password \
+  --output tags.zip
+```
+
+**`--non-interactive` is the important one.** Without it, a missing answer is *prompted for* — so
+a scheduled job sits waiting on a keystroke that never comes, producing no error and no output and
+never finishing. With it, the run fails and names the question it wanted to ask.
+
+### Where to put the password
+
+**There is no `--password` flag, on purpose.** Anything on a command line can be read by every
+other user on the machine with `ps`, and it goes into your shell history.
+
+| | |
+| --- | --- |
+| **A file, or a pipe** 🥇 | `--password-file secret.txt`, or `--password-file -` to read a line from standard input. `chmod 600` it — a file others can read is refused |
+| **An environment variable** 🥈 | `OPENTAGVIEWER_APPLE_PASSWORD`, `OPENTAGVIEWER_DEVICE_PASSCODE`. Good enough for a CI secret store. Weaker than a file: readable through `/proc` by your own processes on Linux, inherited by children, and setting it inline on a command puts it in history anyway |
+| **Being asked** 🥉 | What happens when neither is given |
+
+Set the variable from a secret store or `read -s`, not from a literal in a script you commit. In
+most shells, starting a command with a space also keeps it out of history.
+
+### The flags
+
+| Option | |
+| --- | --- |
+| `--apple-id` | Sign in as this |
+| `--password-file` | Apple ID password, from a file or `-` for standard input |
+| `--passcode-file` | The device screen-lock passcode, the same way |
+| `--device SERIAL` | Unlock with this device instead of picking from a list. Fails and lists what exists if nothing matches |
+| `--all-tags` | Export everything, instead of choosing |
+| `--include-my-devices` | Let `--all-tags` include your own iPhones, iPads and Macs |
+| `--non-interactive` | Fail rather than ask |
+
+> [!WARNING]
+> **`--all-tags` leaves your own devices out deliberately.** A bundle holding your MacBook lets
+> whoever receives it locate *you*. Interactively the CLI names each one and asks again; a
+> scheduled run has nobody to ask, so it exports the tags and prints what it skipped.
+
+`0` means everything asked for was exported. `1` means something was not — including a run that
+wrote a bundle but could not read the account, so do not treat "a file exists" as success.
 
 ---
 
