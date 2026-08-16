@@ -9,6 +9,9 @@ doing.
 
 ---
 
+<img width="800" alt="cli-choose-accessories" src="https://github.com/user-attachments/assets/68b56f61-3b64-4b84-b6d2-fc8c99386da6" />
+
+
 ## Getting it
 
 There is no download for the CLI — it runs from a clone:
