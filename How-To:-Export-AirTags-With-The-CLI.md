@@ -88,7 +88,7 @@ Finally it writes the zip and tells you where. Move it to your phone and
 | `-o`, `--output` | Where to write. Defaults to a timestamped zip in the current directory |
 | `--no-password` | Write a plain zip. **Required for any released version of the app** |
 | `--add-keys FILE` | Add a self-generated tag — [OpenHaystack](https://github.com/seemoo-lab/openhaystack), [Macless Haystack](https://github.com/dchristl/macless-haystack), [FindMy.py](https://github.com/malmeloo/FindMy.py) or a plain list of keys. Repeatable |
-| `--source` | `auto`, `icloud` or `local`. `auto` uses this Mac's own files where it can |
+| `--source` | `auto`, `icloud`, `local` or `none`. `auto` uses this Mac's own files where it can; `none` reads no account at all, for a bundle of nothing but `--add-keys` tags |
 | `--source-user` | What the recipient sees as "exported by". Defaults to your machine's username |
 | `--accept-terms` | Agree to pending iCloud terms without displaying them |
 | `--anisette-url` | Use a remote Anisette server instead of running one locally |
