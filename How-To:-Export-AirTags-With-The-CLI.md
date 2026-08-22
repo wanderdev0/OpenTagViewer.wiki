@@ -207,5 +207,3 @@ Remove it whenever you like at [account.apple.com](https://account.apple.com) â†
 **Remove from Account**, from any browser and with no Apple device. It is not a trusted device and
 cannot receive verification codes, so removing it cannot lock you out â€” see
 [what it looks like](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags#what-this-leaves-on-your-apple-account).
-
-**On disk it leaves nothing at all**: no account file, no cached keys, no saved passcode.
