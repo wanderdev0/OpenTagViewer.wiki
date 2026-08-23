@@ -16,22 +16,33 @@ The steps involved in this process are as follows:
 
 ## 2. 👤 Login to Apple Account
 
-After installing the app, open it up for the first time
+After installing the app, open it up for the first time.
 
-| 2a. Choose your `Language` and `Anisette Server URL`. Both options can be [changed later](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server). <br> You can also use a [custom Anisette Server URL](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Your-Own-Anisette-Server). | 2b. Log in using the credentials of your Apple Account, then choose your 2FA Authentication Method <br> (only `SMS` and `Trusted Device` are available at this time) | 3c. Enter the 6-digit 2FA code |
+| 2a. Choose your `Language` and `Map Provider` — both can be changed later in Settings | 2b. Log in with your Apple Account, then choose how Apple should send your code <br> (only `SMS` and `Trusted Device` are supported) | 2c. Enter the 6-digit code |
 |-----|-----|-----|
-|![5_step](https://github.com/user-attachments/assets/c85eb1ce-1128-4706-ac63-a2a9bc541c73)|![7_step](https://github.com/user-attachments/assets/ecd3a771-ffda-401f-84a0-64b17313eab8)|![8_step](https://github.com/user-attachments/assets/fd704a4e-be5f-4d0b-93be-3fcba4275b92)|
+|![choose language and map provider](images/first-run-language-and-map.png)|![sign in to your Apple account](images/login-1-welcome.png)|![enter the verification code](images/login-3-2fa-code.png)|
+
+> [!NOTE]
+> **There is no Anisette server to choose any more.** Older versions asked for one here, and it
+> was the step people most often got stuck on. The app now produces that data on your phone. It
+> still falls back to a server when it cannot, and you can still pick one yourself — see
+> [Anisette]([Anisette]-Overview) — but it is no longer something to set up before you start.
+
+**Which Apple account?** Any valid one, unless you are going to let the app read your tags out of
+iCloud — in which case it has to be the account the tags are registered to. See
+[the two routes](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Get-AirTags-into-App).
 
 <br>
 
 ## 3. 🏷️ Add your AirTags
 
-Two steps are required here:
-1. First, export your AirTags from a MacOS computer [as in this guide](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac)
-2. Next, import them into the App using the "`Import`" menu option [as in this guide](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App)
+**Two ways now**, and which you want depends on what you have:
 
+- **Let the app read them from your Apple account** — no computer at all.
+  [How to do that](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Connect-Your-iCloud-Account)
+- **Export a `.zip` on a computer and import it** — for self-made tags, for an export somebody
+  sent you, or if you would rather not sign the app in to the owning account.
+  [Export](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags), then
+  [import](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App)
 
-
-
-
-
+👉 [Which one should I use?](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Get-AirTags-into-App)
