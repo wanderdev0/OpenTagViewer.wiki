@@ -8,12 +8,10 @@
 - [What this registers on your Apple account](https://github.com/parawanderer/OpenTagViewer/wiki/What-This-App-Registers-On-Your-Apple-Account)
 
 **How To:**
-
 - [Share your tags](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Share-Your-Tags)
 - [Export logs from the app](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-Logs-From-The-App)
 - [Report a problem](https://github.com/parawanderer/OpenTagViewer/issues/new/choose)
 - [Setup Map providers](https://github.com/parawanderer/OpenTagViewer/wiki/%5BMaps%5D-How-To:-Map-Providers)
-   - Google Maps (*default*)
    - [AMap 高德地图](https://github.com/parawanderer/OpenTagViewer/wiki/%5BMaps%5D-How-To:-Use-AMap-%28%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%29)
 - [Anisette Server Overview](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-Overview) (*Only needed if signing in cannot set itself up.*)
    - [Change your server](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server)
