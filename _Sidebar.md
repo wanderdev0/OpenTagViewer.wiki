@@ -16,7 +16,3 @@
 - [Anisette Server Overview](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-Overview) (*Only needed if signing in cannot set itself up.*)
    - [Change your server](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server)
    - [Run your own](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Your-Own-Anisette-Server)
-
-**Deprecated:**
-- [Export from a Mac](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-From-Mac)
-- [Export by hand](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags)
