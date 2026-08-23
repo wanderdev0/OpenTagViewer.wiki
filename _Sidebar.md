@@ -13,6 +13,6 @@
 - [Report a problem](https://github.com/parawanderer/OpenTagViewer/issues/new/choose)
 - [Setup Map providers](https://github.com/parawanderer/OpenTagViewer/wiki/%5BMaps%5D-How-To:-Map-Providers)
    - [AMap 高德地图](https://github.com/parawanderer/OpenTagViewer/wiki/%5BMaps%5D-How-To:-Use-AMap-%28%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%29)
-- [Anisette Server Overview](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-Overview) (*Only needed if signing in cannot set itself up.*)
+- [Anisette Server Overview](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-Overview) 
    - [Change your server](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server)
    - [Run your own](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Your-Own-Anisette-Server)
