@@ -12,7 +12,8 @@ Three ways, in the order most people should try them:
 
 1. [**The Export Wizard**](#the-export-wizard--recommended) (⭐ recommended) — a window, on any of the three platforms
 2. [**The command-line exporter**](#the-command-line-exporter) — the same thing without a window
-3. [**By hand**](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags) — [deprecated](#doing-it-by-hand-deprecated), and rarely needed now
+3. [**From an existing app installation**](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Share-Your-Tags)
+4. [**By hand**](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Manually-Export-AirTags) — [deprecated](#doing-it-by-hand-deprecated), and rarely needed now
 
 Import steps for inside the Android App are [here](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App).
 
