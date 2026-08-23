@@ -16,7 +16,7 @@ See also:
 
 ### Changing to Custom Anisette Server
 
-This is quite simple. Simply enter your custom server's base URL through any of the methods described in [this page](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server).
+This is quite simple. Simply enter your custom server's base URL through any of the methods described in [this page](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server).
 
 
 

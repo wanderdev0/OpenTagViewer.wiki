@@ -18,7 +18,7 @@ The steps involved in this process are as follows:
 
 After installing the app, open it up for the first time
 
-| 2a. Choose your `Language` and `Anisette Server URL`. Both options can be [changed later](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Change-Anisette-Server). <br> You can also use a [custom Anisette Server URL](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Your-Own-Anisette-Server). | 2b. Log in using the credentials of your Apple Account, then choose your 2FA Authentication Method <br> (only `SMS` and `Trusted Device` are available at this time) | 3c. Enter the 6-digit 2FA code |
+| 2a. Choose your `Language` and `Anisette Server URL`. Both options can be [changed later](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server). <br> You can also use a [custom Anisette Server URL](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Your-Own-Anisette-Server). | 2b. Log in using the credentials of your Apple Account, then choose your 2FA Authentication Method <br> (only `SMS` and `Trusted Device` are available at this time) | 3c. Enter the 6-digit 2FA code |
 |-----|-----|-----|
 |![5_step](https://github.com/user-attachments/assets/c85eb1ce-1128-4706-ac63-a2a9bc541c73)|![7_step](https://github.com/user-attachments/assets/ecd3a771-ffda-401f-84a0-64b17313eab8)|![8_step](https://github.com/user-attachments/assets/fd704a4e-be5f-4d0b-93be-3fcba4275b92)|
 

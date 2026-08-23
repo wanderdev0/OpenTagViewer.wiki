@@ -40,6 +40,10 @@ it locally, and nothing is shared with anyone.
 In OpenTagViewer, go to **Settings → Map Provider → AMap**. Because no key is stored yet,
 the app takes you straight to the API key dialog.
 
+| Settings → Map Provider | The API key dialog |
+|------|------|
+| ![map provider setting](images/settings-3-map-provider.png) | ![AMap API key dialog](images/settings-4-amap-key.png) |
+
 That dialog displays something like:
 
 ```
