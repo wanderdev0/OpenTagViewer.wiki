@@ -153,7 +153,3 @@ You will now be able to track your AirTags on your Android phone indefinitely! �
 > [!TIP]
 > **Something not working?** The app can write a log for you —
 > [how to export it](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-Logs-From-The-App).
-
---------------
-
-🆘 In cases of issues or bugs, feel free to open an `Issue` on [this page](https://github.com/parawanderer/OpenTagViewer/issues/new)
