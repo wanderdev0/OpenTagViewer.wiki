@@ -1,1 +1,1 @@
-🆘 In cases of issues or bugs, feel free to open an `Issue` on [this page](https://github.com/parawanderer/OpenTagViewer/issues/new) with [logs from the app](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-Logs-From-The-App)
+🆘 In cases of issues or bugs, feel free to open an `Issue` on [this page](https://github.com/parawanderer/OpenTagViewer/issues/new/choose) with [logs from the app](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-Logs-From-The-App)
