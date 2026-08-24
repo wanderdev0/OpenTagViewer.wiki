@@ -1,3 +1,4 @@
+**General:**
 - [Home](https://github.com/parawanderer/OpenTagViewer/wiki/Home)
 - [Install the app](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Install-App)
 - [Get your tags in](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Get-AirTags-into-App)
