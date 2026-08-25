@@ -5,7 +5,7 @@
   - [Read them from iCloud](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Connect-Your-iCloud-Account)
   - [Export a zip](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags)
     - […with the CLI](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags-With-The-CLI)
-    - [Import the zip](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App)
+  - [Import the zip](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App)
 - [What this registers on your Apple account](https://github.com/parawanderer/OpenTagViewer/wiki/What-This-App-Registers-On-Your-Apple-Account)
 
 **How To:**
