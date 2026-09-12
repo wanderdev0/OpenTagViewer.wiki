@@ -104,10 +104,12 @@ Two steps:
 **Both routes add an entry to your Apple account's device list**, and they are not the same kind
 of thing:
 
-- **`0PENTAGVIEWR`, the app — do not remove this one.** It *is* the app's session. Removing it
+- **`0PENTAGV…`, the app — do not remove this one.** It *is* the app's session. Removing it
   signs the app out and you start again.
-- **`0PENTAGXPORT`, the exporter — remove it whenever you like.** It signed in once to write your
+- **`0PENTAGX…`, the exporter — remove it whenever you like.** It signed in once to write your
   zip and has no further part in anything.
+
+The last four characters differ per install, so match on the first eight.
 
 Apple shows both beside "If you do not recognise this device", which is why they look alike. The
 app explains this on screen when you connect; the full version, including what to do about several

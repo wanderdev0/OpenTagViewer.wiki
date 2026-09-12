@@ -150,7 +150,8 @@ key that decrypts its Find My cache. Then you are straight at
 <img src="images/exporter-1.1.0-step-4.B.1.png" alt="The device-registration notice" height="380">
 
 Signing in registers a device on your Apple account. It appears in your device list as a
-**MacBook Pro on macOS 13.4.1, serial `0PENTAGXPORT`** — that is this program, not a Mac you own.
+**MacBook Pro on macOS 13.4.1, with a serial beginning `0PENTAGX`** — that is this program, not a
+Mac you own.
 
 It is one entry however many times you export, and you can remove it whenever you like at
 [account.apple.com](https://account.apple.com) → **Devices** → **Remove from Account**, from any
@@ -290,13 +291,14 @@ this:
 | --- | --- |
 | Model | MacBook Pro 14" |
 | Version | macOS 13.4.1 |
-| **Serial Number** | **`0PENTAGXPORT`** |
+| **Serial Number** | **`0PENTAGX` followed by four characters** |
 
 The model and version come from the library the exporter uses, which has always presented itself
 as a MacBook Pro and authenticates fine that way. **The serial is the part that identifies it** —
-`0PENTAGXPORT` is this exporter, and it is deliberately not shaped like real hardware so you can
-tell it apart from a Mac you own. (If you also use the Android app, that registers separately as
-`0PENTAGVIEWR`.)
+`0PENTAGX…` is this exporter, and it is deliberately not shaped like real hardware so you can tell
+it apart from a Mac you own. The last four characters are drawn once on this machine, so yours will
+not match the screenshot above. (If you also use the Android app, that registers separately, with a
+serial beginning `0PENTAGV`.)
 
 It is **one entry no matter how many times you export**, because the identity is stable.
 

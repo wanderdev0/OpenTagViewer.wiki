@@ -199,9 +199,10 @@ whole key history. Expected, and nothing can be done from this side.
 
 **Nothing on macOS 14 or older**, which never signs in.
 
-Everywhere else, one entry in your Apple device list: a **MacBook Pro on macOS 13.4.1, serial
-`0PENTAGXPORT`**. That is this program — the model and OS come from the library it uses, and the
-serial is the exporter's own. One entry however many times you export.
+Everywhere else, one entry in your Apple device list: a **MacBook Pro on macOS 13.4.1, with a
+serial beginning `0PENTAGX`**. That is this program — the model and OS come from the library it
+uses, and the serial is the exporter's own, with its last four characters drawn once on this
+machine. One entry however many times you export.
 
 Remove it whenever you like at [account.apple.com](https://account.apple.com) → **Devices** →
 **Remove from Account**, from any browser and with no Apple device. It is not a trusted device and

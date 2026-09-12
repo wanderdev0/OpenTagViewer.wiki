@@ -52,9 +52,10 @@ just added to your Apple account.
 | ![tags found](images/icloud-4-tags-found.png) | ![device registered](images/icloud-5-device-registered.png) |
 
 **That second screen is the one worth stopping on.** Signing in adds the app to your Apple account's
-device list, as a `MacBookPro` with the serial `0PENTAGVIEWR`. Apple shows it beside "If you do not
-recognise this device", so it looks like something to tidy up — **removing it signs the app out**,
-and you would set this up again from the beginning.
+device list, as a `MacBookPro` with a serial beginning `0PENTAGV`. The screen shows you the exact
+one this install registered — each install picks its own last four characters. Apple shows the entry
+beside "If you do not recognise this device", so it looks like something to tidy up — **removing it
+signs the app out**, and you would set this up again from the beginning.
 
 More on that, including what to do if you find several:
 [What this registers on your Apple account](https://github.com/parawanderer/OpenTagViewer/wiki/What-This-App-Registers-On-Your-Apple-Account).
