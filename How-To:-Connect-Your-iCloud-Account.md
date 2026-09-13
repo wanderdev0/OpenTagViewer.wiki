@@ -76,6 +76,16 @@ owning account can read them out.
 **Could not tell** — Apple did not give a usable answer. Generally a service having a bad day
 rather than anything about your account, and worth trying again later.
 
+### "Apple refused the request" or a `503` error
+
+**Update the app.** Between late August and mid-September 2026 Apple started refusing sign-ins
+from this app — and from every other app of its kind, including AltStore, SideStore and Macless
+Haystack — because of how they identified themselves. It had nothing to do with your Apple ID,
+your password, your network or your device, and no setting fixed it.
+
+It is fixed. If you are on an older build, sign-in will keep failing until you update. If you are
+on the current version and still see a `503`, that is worth reporting.
+
 ### Something else
 
 The log will say more than the screen does.
