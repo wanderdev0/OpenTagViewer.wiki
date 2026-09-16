@@ -2,8 +2,10 @@
 
 **You own some AirTags. Somebody else wants to see where they are, on their own Android phone.**
 
-You can do the whole thing from your phone — no computer, no Mac. The app exports the tags you
-choose as a `.zip`, and they import that file.
+You can do the whole thing from your **Android phone** — no computer, no Mac. The app exports the tags you
+choose as a `.zip`, and they import that file. 
+
+If you don't have an Android phone, then you can follow [these instructions](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Export-AirTags#the-export-wizard--recommended) for how to perform the same procedure using a computer.
 
 > [!WARNING]
 > **This is not a share that can be taken back.** The file contains the keys to those tags.
