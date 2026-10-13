@@ -17,3 +17,4 @@
 - [Anisette Server Overview](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-Overview) 
    - [Change your server](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Change-Anisette-Server)
    - [Run your own](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Your-Own-Anisette-Server)
+- [Google Find Hub trackers (experimental)](https://github.com/parawanderer/OpenTagViewer/wiki/%5BGoogle%5D-How-To:-Find-Hub-Trackers)
