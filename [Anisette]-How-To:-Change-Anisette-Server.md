@@ -1,8 +1,13 @@
 # Choosing Anisette Server
 
-You need to choose an Anisette server initially, on app startup. 
+> [!WARNING]
+> **You probably don't want a server.** The app makes this data on your phone by default (**On this device**), and that is the only way a new sign-in can load your tags' locations. The usual public servers, SideStore's included, run Apple's Android code, and since October 2026 Apple gives the Find My token only to sign-ins from a Mac or an iPhone: you can sign in through them, but locations will not load. A server would have to produce macOS Anisette data, and we don't know of one that does yet. See [Host Your Own Anisette Server](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-How-To:-Your-Own-Anisette-Server).
 
-The default server that will be pre-populated in this field is [SideStore's server](https://sidestore.io/).
+You don't need to choose a server: the app only shows the server field on the sign-in screen when it can't produce the data on your phone. To use one anyway, open `Settings` ➡️ `Anisette Provider` and set the mode to `Remote server`. You will have to sign in again.
+
+The screenshots below are from an older version of the app.
+
+The server suggested in this field is [SideStore's server](https://sidestore.io/).
 
 
 You can select a different "suggested" server from the drop-down (the list here is based on [this repo](https://github.com/SideStore/anisette-servers) managed by SideStore), or provide your own URL in the box
@@ -15,7 +20,6 @@ The server input box will require you to press the "completed"/✅ key on the ke
 
  
 
-You can enter a custom Anisette Server URL in the app right after it is opened for the first time, by logging out and navigating "back" (⬅️) from the user credentials input, or by going through the settings and re-doing the authentication process.
 
 
 ### Changing Anisette Server after Login

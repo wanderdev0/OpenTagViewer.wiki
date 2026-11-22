@@ -1,5 +1,14 @@
 # Host Your Own Anisette Server
 
+> [!WARNING]
+> **The usual Anisette servers no longer work for new sign-ins.** The servers below run Apple's **Android** code, so Apple sees an Android machine. Since October 2026 Apple only gives the Find My token to sign-ins from a **Mac or an iPhone**: through one of these servers you can sign in, but your tags' locations will not load.
+>
+> A server would have to produce **macOS** Anisette data instead: a real Mac using its own Apple code (AOSKit), or Apple's macOS CoreADI running under emulation, which is what the app's default **On this device** does on your phone. The token Apple gives is also tied to that one machine, so the server has to keep being the same machine for every request.
+>
+> We don't know of a ready-made server that does this yet, and haven't tested any. Unless you have one, use **On this device**. See [Anisette Overview](https://github.com/parawanderer/OpenTagViewer/wiki/%5BAnisette%5D-Overview).
+
+The rest of this page is kept for sessions that were already working through a server, and in case such a server appears.
+
 Many approaches are possible to do this. This wiki page documents one possible approach.
 
 At the end of the day you want to run one of these servers:
