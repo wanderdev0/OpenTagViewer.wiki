@@ -95,9 +95,19 @@ work.
 
 The app is not signed by Apple or Microsoft, so both will object the first time.
 
-**macOS** — you will get a warning about an "unknown developer". Follow
-[Apple's guide](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac) to add an exception;
-it asks for your password, then confirms in a second box.
+**macOS** — you will get one of two warnings:
+
+- *"cannot be opened because it is from an unidentified developer"*: follow
+  [Apple's guide](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac) to add an
+  exception; it asks for your password, then confirms in a second box.
+- *"OpenTagViewer.app is damaged and cannot be opened. You should move it to the Trash."*: it is
+  not damaged, and **do not move it to the Trash**. Newer macOS versions say this about any
+  downloaded app that Apple has not notarised, and this one is not. Open **Terminal**, type
+  `xattr -dr com.apple.quarantine ` (with the space at the end), drag `OpenTagViewer.app` into
+  the Terminal window to fill in its path, and press Enter. Then open the app again. This
+  removes the "downloaded from the internet" flag from this one app and changes nothing else.
+  It is needed again for each new version you download
+  ([#279](https://github.com/parawanderer/OpenTagViewer/issues/279)).
 
 **Windows** — SmartScreen shows "Windows protected your PC". Choose **More info → Run anyway**.
 
