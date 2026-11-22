@@ -48,13 +48,15 @@ If Google ever stops accepting the service's tokens, `/health` shows an error. R
 
 ## Set up the app
 
-1. Open **Settings → Extra location sources (experimental)**.
+1. Open **Settings → Google Find Hub (experimental)**.
 2. Enter the service's address and API token. If your reverse proxy uses Basic Auth, enter that username and password too.
 3. Tap **Test connection**. It should say how many trackers the service found.
 
+<img src="images/find-hub-settings.png" width="280" alt="Settings: Google Find Hub"/>
+
 Then, either:
 
-- **Add a tracker as a device:** in the ⋮ menu on the map or on My Devices, choose **Add from Google Find Hub (experimental)** and pick the tracker.
+- **Add a tracker as a device:** in the ⋮ menu on the map or on My Devices, choose **Import**, then **Google Find Hub (experimental)**, and pick the tracker.
 - **Or link one to a device you already have:** on that device's page, open the ⋮ menu, choose **Link Google tracker (experimental)** and pick it. Choose **None** to remove the link.
 
 When a position came from Google, the map card says so ("· Google").

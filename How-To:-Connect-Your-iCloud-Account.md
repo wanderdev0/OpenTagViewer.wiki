@@ -20,13 +20,16 @@ go the [file route](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-I
 
 ## Where to start it
 
-Three places, all the same flow:
+Any of these, all the same flow:
 
-- the **My Devices** screen — *Fetch tags from my Apple account*
-- the **Read your tags from iCloud?** prompt over the map, if the app offers it
-- **Settings**, at any time
+- the **Setup** shown after your first sign-in — its last step, *Get your tags* ➡️ **Connect tags from iCloud**
+- **Settings ➡️ Apple iCloud link ➡️ Connect tags from iCloud**, at any time
+- the **My Devices** screen — *Fetch my tags from my Apple account*
+- the **Read your tags from iCloud?** prompt over the map, if the app offers it (older installs)
 
-<img src="images/import-1-my-devices-empty.png" width="300" alt="import 1 my devices empty"/>
+| Setup's last step | Settings ➡️ Apple iCloud link |
+|------|------|
+| <img src="images/setup-3-tags.png" width="260" alt="Setup: get your tags"/> | <img src="images/icloud-link-unlinked.png" width="260" alt="Apple iCloud link, not linked"/> |
 
 ## Step 1 — Unlock your Apple keychain
 
@@ -100,6 +103,16 @@ with that file attached.
 
 New tags you register later appear on their own, and renaming a tag in Apple's Find My is
 reflected here. There is nothing to re-export and nothing to keep in step by hand.
+
+**Settings ➡️ Apple iCloud link** then says *Linked to your Apple account*. From there:
+
+- **Check for new tags** reads the account again straight away, with no passcode.
+- **Unlink my Apple account** makes the app forget its keys for your account, which stops it
+  reading the account. It does **not** remove the app's entry from your Apple device list; remove
+  that in Find My or your Apple ID settings if you want it gone. Linking again needs a device
+  passcode again. Your tags stay in the app either way.
+
+<img src="images/icloud-link-linked.png" width="260" alt="Apple iCloud link, linked"/>
 
 If you would rather not stay signed in to the owning account, you can
 [export your tags to a file](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Share-Your-Tags)

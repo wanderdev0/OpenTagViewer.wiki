@@ -13,10 +13,10 @@ already scrolled away. If the app crashed, reopen it and do the thing that crash
 
 ## 2. Turn it on, and export it
 
-**Settings** → **Enable debug data**, then back on the map open the **⋮** menu in the top right →
-**Export Logs**, and choose where to save it.
+**Settings** → **Enable debug data** (at the bottom, under **App**), then back on the map open the
+**⋮** menu in the top right → **Export Logs**, and choose where to save it.
 
-| Settings → Enable debug data | Map ⋮ → Export Logs |
+| Settings → App → Enable debug data | Map ⋮ → Export Logs |
 |------|------|
 | ![enable debug data](images/logs-1-enable-debug-data.png) | ![export logs](images/logs-2-export-logs.png) |
 

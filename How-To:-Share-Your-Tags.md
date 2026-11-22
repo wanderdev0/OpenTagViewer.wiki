@@ -44,8 +44,9 @@ route, code by another.
 ## Step 4 — What they do
 
 They install the app, sign in to **any** Apple account — their own, or a free one made for the
-purpose, it does not need to be yours and cannot be — then choose **Import tags from a file** on
-My Devices and enter the code.
+purpose, it does not need to be yours and cannot be — then open the **⋮** menu ➡️ **Import** ➡️
+**OpenTagViewer exporter tags** (or tap **Import tags from a file** on an empty My Devices
+screen), pick the file and enter the code.
 
 Full instructions for them:
 [Import a zip into the App](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Import-Export-Zip-In-App).

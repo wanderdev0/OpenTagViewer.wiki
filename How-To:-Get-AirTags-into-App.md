@@ -25,7 +25,7 @@
 
 ---
 
-## 🟢 The short way: **Fetch tags from my Apple account**
+## 🟢 The short way: **Fetch my tags from my Apple account**
 
 **For tags registered to an Apple account you control.**
 
@@ -44,9 +44,10 @@ This route cannot work for self-made tags — there is no Apple account holding 
 <img src="images/icloud-0-offer-on-map.png" width="300" alt="icloud 0 offer on map"/>
 
 > [!TIP]
-> **The app offers this to you.** If you have used it before, a *"Read your tags from iCloud?"*
-> prompt appears over the map with **Set up now** and **Not now**. Declining is not final — it is
-> in **Settings** afterwards, and on the **My Devices** screen.
+> **The app offers this to you.** After your first sign-in, the last step of **Setup** is
+> *Get your tags* ➡️ **Connect tags from iCloud**. If you were signed in before Setup existed, a
+> *"Read your tags from iCloud?"* prompt over the map offers it instead. Declining is not final —
+> it is under **Settings ➡️ Apple iCloud link** afterwards, and on the **My Devices** screen.
 
 👉 **[Connect your iCloud account](https://github.com/parawanderer/OpenTagViewer/wiki/How-To:-Connect-Your-iCloud-Account)**
 
@@ -118,8 +119,9 @@ of them, is here:
 
 <img src="images/import-1-my-devices-empty.png" width="300" alt="import 1 my devices empty"/>
 
-**In the app, both routes are the two buttons on the My Devices screen:** *Fetch tags from my
-Apple account*, and *Import tags from a file*.
+**In the app, both routes are the two buttons on the empty My Devices screen:** *Fetch my tags
+from my Apple account*, and *Import tags from a file*. Once you have tags, they are under
+**Settings ➡️ Apple iCloud link** and the **⋮** menu ➡️ **Import**.
 
 ---
 
